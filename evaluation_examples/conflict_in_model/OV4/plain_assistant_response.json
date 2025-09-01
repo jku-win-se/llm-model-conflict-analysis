@@ -1,0 +1,37 @@
+{
+    "changes": {
+        "diff_a": "Added a new property 'powerRating' to the 'ElectricalDevice' class.",
+        "diff_b": "Added new properties 'ampere', 'frequency', 'volts', and 'watts' to the 'ElectricalDevice' class."
+    },
+    "conflicts": [
+        {
+            "classification": {
+                "conflict_group": "Overlapping Change",
+                "conflict_origin": "Domain",
+                "conflict_concern": "Contradicting"
+            },
+            "description": "Both diffs modify the 'ElectricalDevice' class by adding new properties, potentially leading to overlapping or conflicting changes.",
+            "conflicting_elements_ids": [
+                "{AF2B79EB-E7D1-4907-ADD6-6E7D0DA05238}"
+            ],
+            "resolution_options": [
+                {
+                    "action": "Keep changes from diff_a",
+                    "rationale": "Prioritize the addition of 'powerRating' property."
+                },
+                {
+                    "action": "Keep changes from diff_b",
+                    "rationale": "Prioritize the addition of 'ampere', 'frequency', 'volts', and 'watts' properties."
+                },
+                {
+                    "action": "Keep changes from both diffs",
+                    "rationale": "Integrate all new properties into the 'ElectricalDevice' class."
+                },
+                {
+                    "action": "Consult with contributors",
+                    "rationale": "Ensure the changes align with the intended design and avoid redundancy."
+                }
+            ]
+        }
+    ]
+}

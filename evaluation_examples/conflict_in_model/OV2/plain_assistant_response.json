@@ -1,0 +1,59 @@
+{
+    "changes": {
+        "diff_a": "Diff A introduces a new class 'ProxyConnector' and modifies the association 'PWC' to include this new class. It also removes the 'specification' property from 'PWC' and introduces a new class 'Specification'.",
+        "diff_b": "Diff B removes the association 'PWC' and introduces a new association between 'PWC' and 'Specification'. It also introduces a new association between 'Vendor' and 'Specification' and modifies the 'Vendor' class."
+    },
+    "conflicts": [
+        {
+            "classification": {
+                "conflict_group": "Overlapping Change",
+                "conflict_origin": "Domain",
+                "conflict_concern": "Contradicting"
+            },
+            "description": "Diff A modifies the 'PWC' association while Diff B removes it.",
+            "conflicting_elements_ids": [
+                "{A57924A1-8144-429c-8E9E-38627265E29E}"
+            ],
+            "resolution_options": [
+                {
+                    "action": "Keep changes from diff_a",
+                    "rationale": "Preserves the modifications made to the 'PWC' association."
+                },
+                {
+                    "action": "Keep changes from diff_b",
+                    "rationale": "Aligns with the removal of the 'PWC' association as per Diff B."
+                },
+                {
+                    "action": "Consult with contributors",
+                    "rationale": "Ensures the decision aligns with the intended model evolution."
+                }
+            ]
+        },
+        {
+            "classification": {
+                "conflict_group": "Overlapping Change",
+                "conflict_origin": "Domain",
+                "conflict_concern": "Contradicting"
+            },
+            "description": "Diff A removes the 'specification' property from 'PWC', while Diff B introduces a new association involving 'Specification'.",
+            "conflicting_elements_ids": [
+                "{5DA19728-D942-48fe-B8A9-768653449672}",
+                "{9D26D0E6-4581-4457-9A31-5340A47B1D0C}"
+            ],
+            "resolution_options": [
+                {
+                    "action": "Keep changes from diff_a",
+                    "rationale": "Maintains the removal of the 'specification' property."
+                },
+                {
+                    "action": "Keep changes from diff_b",
+                    "rationale": "Introduces the new association involving 'Specification'."
+                },
+                {
+                    "action": "Consult with contributors",
+                    "rationale": "Clarifies the intended role of 'Specification' in the model."
+                }
+            ]
+        }
+    ]
+}

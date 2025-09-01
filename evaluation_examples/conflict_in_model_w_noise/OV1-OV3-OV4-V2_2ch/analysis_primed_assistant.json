@@ -1,0 +1,62 @@
+{
+    "changes": {
+        "diff_a": "Modifications include the addition of a new class 'OperableWindow', changes in generalizations for 'DriverWindow' and 'PassengerWindow', and removal of the 'ElectricHeater' class.",
+        "diff_b": "Modifications include the addition of a new class 'Sunroof', changes in the 'ElectricMotor' class to use a new enumeration 'MotorType', and updates to the 'ElectricalDevice' class."
+    },
+    "conflicts": [
+        {
+            "classification": {
+                "conflict_group": "Overlapping Change",
+                "conflict_origin": "Domain",
+                "conflict_concern": "Contradicting"
+            },
+            "description": "The 'ElectricHeater' class is removed in diff_a but modified in diff_b.",
+            "conflicting_elements_ids": [
+                "{2A33763C-DE84-4b49-A5F2-7C3449CF8C27}"
+            ],
+            "resolution_options": [
+                {
+                    "action": "Keep changes from diff_a",
+                    "rationale": "Prioritize the removal of the 'ElectricHeater' class as per diff_a."
+                },
+                {
+                    "action": "Keep changes from diff_b",
+                    "rationale": "Retain the modifications to the 'ElectricHeater' class as per diff_b."
+                },
+                {
+                    "action": "Consult with contributors",
+                    "rationale": "Discuss with contributors to determine the intended outcome for the 'ElectricHeater' class."
+                }
+            ]
+        },
+        {
+            "classification": {
+                "conflict_group": "Overlapping Change",
+                "conflict_origin": "Domain",
+                "conflict_concern": "Equivalent"
+            },
+            "description": "Both diffs modify the 'ElectricMotor' class, with diff_a changing the property name and diff_b introducing a new enumeration type.",
+            "conflicting_elements_ids": [
+                "{23A6DBF5-C595-4d11-9C3B-A0ED6B6DDEC4}"
+            ],
+            "resolution_options": [
+                {
+                    "action": "Keep changes from diff_a",
+                    "rationale": "Apply the property name change as per diff_a."
+                },
+                {
+                    "action": "Keep changes from diff_b",
+                    "rationale": "Apply the new enumeration type as per diff_b."
+                },
+                {
+                    "action": "Keep changes from both diffs",
+                    "rationale": "Integrate both changes to ensure all updates are included."
+                },
+                {
+                    "action": "Consult with contributors",
+                    "rationale": "Verify the intended modifications with contributors to resolve the conflict."
+                }
+            ]
+        }
+    ]
+}

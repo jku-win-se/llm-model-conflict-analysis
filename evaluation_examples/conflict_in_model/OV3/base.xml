@@ -1,0 +1,995 @@
+<?xml  version='1.0' encoding='windows-1252' ?>
+<xmi:XMI xmlns:xmi="http://schema.omg.org/spec/XMI/2.1" xmi:version="2.1" xmlns:uml="http://schema.omg.org/spec/UML/2.1">
+	<xmi:Documentation exporter="Enterprise Architect" exporterVersion="6.5" exporterID="1628"/>
+	<uml:Model xmi:type="uml:Model" name="EA_Model" visibility="public">
+		<packagedElement xmi:type="uml:Package" xmi:id="EAPK_F924D2EA_15E1_478c_BEFE_CD60C1B222DC" name="PWC_DomainModel" visibility="public">
+			<packagedElement xmi:type="uml:Class" xmi:id="EAID_01EECE35_2F36_4b19_8CB2_E0C064310DD7" name="DriverWindow" visibility="public">
+				<generalization xmi:type="uml:Generalization" xmi:id="EAID_7EE6EB76_0AEE_46eb_A3F2_FBDE814D57DB" general="EAID_5D55FA94_67FE_4397_B58D_A518B40620AB" isSubstitutable="true"/>
+				<ownedAttribute xmi:type="uml:Property" xmi:id="EAID_D7075BD0_521C_498e_B02A_FB2EBCA340CA" visibility="public" aggregation="composite" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false">
+					<type xmi:idref="EAID_2342C2DA_FEBF_408b_8224_EE762EADEB79"/>
+					<lowerValue xmi:type="uml:LiteralInteger" xmi:id="EAID_LI000003_521C_498e_B02A_FB2EBCA340CA" value="2"/>
+					<upperValue xmi:type="uml:LiteralInteger" xmi:id="EAID_LI000004_521C_498e_B02A_FB2EBCA340CA" value="2"/>
+				</ownedAttribute>
+			</packagedElement>
+			<packagedElement xmi:type="uml:Association" xmi:id="EAID_A4E1993E_F519_4b00_87EB_083A7E116EB7" visibility="public">
+				<memberEnd xmi:idref="EAID_dstE1993E_F519_4b00_87EB_083A7E116EB7"/>
+				<memberEnd xmi:idref="EAID_srcE1993E_F519_4b00_87EB_083A7E116EB7"/>
+				<ownedEnd xmi:type="uml:Property" xmi:id="EAID_srcE1993E_F519_4b00_87EB_083A7E116EB7" visibility="public" association="EAID_A4E1993E_F519_4b00_87EB_083A7E116EB7" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="composite">
+					<type xmi:idref="EAID_2342C2DA_FEBF_408b_8224_EE762EADEB79"/>
+					<lowerValue xmi:type="uml:LiteralInteger" xmi:id="EAID_LI000001__F519_4b00_87EB_083A7E116EB7" value="2"/>
+					<upperValue xmi:type="uml:LiteralInteger" xmi:id="EAID_LI000002__F519_4b00_87EB_083A7E116EB7" value="2"/>
+				</ownedEnd>
+			</packagedElement>
+			<packagedElement xmi:type="uml:Class" xmi:id="EAID_AF2B79EB_E7D1_4907_ADD6_6E7D0DA05238" name="ElectricalDevice" visibility="public"/>
+			<packagedElement xmi:type="uml:Class" xmi:id="EAID_2BCE4C62_A15F_4c71_A766_87521BBF1E9A" name="ElectricHeater" visibility="public"/>
+			<packagedElement xmi:type="uml:Association" xmi:id="EAID_4356FFB5_0AAC_4efd_AB33_669A09DDA4B4" visibility="public">
+				<memberEnd xmi:idref="EAID_dst56FFB5_0AAC_4efd_AB33_669A09DDA4B4"/>
+				<ownedEnd xmi:type="uml:Property" xmi:id="EAID_dst56FFB5_0AAC_4efd_AB33_669A09DDA4B4" visibility="public" association="EAID_4356FFB5_0AAC_4efd_AB33_669A09DDA4B4" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
+					<type xmi:idref="EAID_5D55FA94_67FE_4397_B58D_A518B40620AB"/>
+					<lowerValue xmi:type="uml:LiteralInteger" xmi:id="EAID_LI000005__0AAC_4efd_AB33_669A09DDA4B4" value="1"/>
+					<upperValue xmi:type="uml:LiteralInteger" xmi:id="EAID_LI000006__0AAC_4efd_AB33_669A09DDA4B4" value="1"/>
+				</ownedEnd>
+				<memberEnd xmi:idref="EAID_src56FFB5_0AAC_4efd_AB33_669A09DDA4B4"/>
+				<ownedEnd xmi:type="uml:Property" xmi:id="EAID_src56FFB5_0AAC_4efd_AB33_669A09DDA4B4" visibility="public" association="EAID_4356FFB5_0AAC_4efd_AB33_669A09DDA4B4" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
+					<type xmi:idref="EAID_2BCE4C62_A15F_4c71_A766_87521BBF1E9A"/>
+					<lowerValue xmi:type="uml:LiteralInteger" xmi:id="EAID_LI000025__0AAC_4efd_AB33_669A09DDA4B4" value="0"/>
+					<upperValue xmi:type="uml:LiteralInteger" xmi:id="EAID_LI000026__0AAC_4efd_AB33_669A09DDA4B4" value="1"/>
+				</ownedEnd>
+			</packagedElement>
+			<packagedElement xmi:type="uml:Association" xmi:id="EAID_A3D91AAF_B60E_4e6a_8166_C8D6ABCC3819" name="sends control command to" visibility="public">
+				<memberEnd xmi:idref="EAID_dstD91AAF_B60E_4e6a_8166_C8D6ABCC3819"/>
+				<memberEnd xmi:idref="EAID_srcD91AAF_B60E_4e6a_8166_C8D6ABCC3819"/>
+				<ownedEnd xmi:type="uml:Property" xmi:id="EAID_srcD91AAF_B60E_4e6a_8166_C8D6ABCC3819" visibility="public" association="EAID_A3D91AAF_B60E_4e6a_8166_C8D6ABCC3819" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
+					<type xmi:idref="EAID_1136409F_5DFB_4f0d_8EF3_0F5BC0109493"/>
+				</ownedEnd>
+				<ownedEnd xmi:type="uml:Property" xmi:id="EAID_dstD91AAF_B60E_4e6a_8166_C8D6ABCC3819" visibility="public" association="EAID_A3D91AAF_B60E_4e6a_8166_C8D6ABCC3819" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
+					<type xmi:idref="EAID_2BCE4C62_A15F_4c71_A766_87521BBF1E9A"/>
+				</ownedEnd>
+			</packagedElement>
+			<packagedElement xmi:type="uml:Class" xmi:id="EAID_2A33763C_DE84_4b49_A5F2_7C3449CF8C27" name="ElectricHeater" visibility="public">
+				<generalization xmi:type="uml:Generalization" xmi:id="EAID_88762C44_7D6F_4739_9865_8EA71FFF8678" general="EAID_AF2B79EB_E7D1_4907_ADD6_6E7D0DA05238" isSubstitutable="true"/>
+			</packagedElement>
+			<packagedElement xmi:type="uml:Association" xmi:id="EAID_0E5BF317_3915_4844_8E67_2FE201F87470" visibility="public">
+				<memberEnd xmi:idref="EAID_dst5BF317_3915_4844_8E67_2FE201F87470"/>
+				<memberEnd xmi:idref="EAID_src5BF317_3915_4844_8E67_2FE201F87470"/>
+				<ownedEnd xmi:type="uml:Property" xmi:id="EAID_src5BF317_3915_4844_8E67_2FE201F87470" visibility="public" association="EAID_0E5BF317_3915_4844_8E67_2FE201F87470" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
+					<type xmi:idref="EAID_5D55FA94_67FE_4397_B58D_A518B40620AB"/>
+					<lowerValue xmi:type="uml:LiteralInteger" xmi:id="EAID_LI000007__3915_4844_8E67_2FE201F87470" value="1"/>
+					<upperValue xmi:type="uml:LiteralInteger" xmi:id="EAID_LI000008__3915_4844_8E67_2FE201F87470" value="1"/>
+				</ownedEnd>
+				<ownedEnd xmi:type="uml:Property" xmi:id="EAID_dst5BF317_3915_4844_8E67_2FE201F87470" visibility="public" association="EAID_0E5BF317_3915_4844_8E67_2FE201F87470" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
+					<type xmi:idref="EAID_2A33763C_DE84_4b49_A5F2_7C3449CF8C27"/>
+					<lowerValue xmi:type="uml:LiteralInteger" xmi:id="EAID_LI000023__3915_4844_8E67_2FE201F87470" value="0"/>
+					<upperValue xmi:type="uml:LiteralInteger" xmi:id="EAID_LI000024__3915_4844_8E67_2FE201F87470" value="1"/>
+				</ownedEnd>
+			</packagedElement>
+			<packagedElement xmi:type="uml:Association" xmi:id="EAID_716B2537_D05A_4e23_B914_1D7847400AB4" name="sends control command to" visibility="public">
+				<memberEnd xmi:idref="EAID_dst6B2537_D05A_4e23_B914_1D7847400AB4"/>
+				<memberEnd xmi:idref="EAID_src6B2537_D05A_4e23_B914_1D7847400AB4"/>
+				<ownedEnd xmi:type="uml:Property" xmi:id="EAID_src6B2537_D05A_4e23_B914_1D7847400AB4" visibility="public" association="EAID_716B2537_D05A_4e23_B914_1D7847400AB4" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
+					<type xmi:idref="EAID_1136409F_5DFB_4f0d_8EF3_0F5BC0109493"/>
+				</ownedEnd>
+				<ownedEnd xmi:type="uml:Property" xmi:id="EAID_dst6B2537_D05A_4e23_B914_1D7847400AB4" visibility="public" association="EAID_716B2537_D05A_4e23_B914_1D7847400AB4" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
+					<type xmi:idref="EAID_2A33763C_DE84_4b49_A5F2_7C3449CF8C27"/>
+				</ownedEnd>
+			</packagedElement>
+			<packagedElement xmi:type="uml:Class" xmi:id="EAID_23A6DBF5_C595_4d11_9C3B_A0ED6B6DDEC4" name="ElectricMotor" visibility="public">
+				<ownedAttribute xmi:type="uml:Property" xmi:id="EAID_153DC502_9C44_4b23_ADE8_09312B6D3596" name="power" visibility="private" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false">
+					<lowerValue xmi:type="uml:LiteralInteger" xmi:id="EAID_LI000009_9C44_4b23_ADE8_09312B6D3596" value="1"/>
+					<upperValue xmi:type="uml:LiteralInteger" xmi:id="EAID_LI000010_9C44_4b23_ADE8_09312B6D3596" value="1"/>
+					<type xmi:idref="EAJava_int"/>
+				</ownedAttribute>
+				<ownedAttribute xmi:type="uml:Property" xmi:id="EAID_E27D3922_101D_4a84_968E_0899138E8BEB" name="type" visibility="private" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false">
+					<lowerValue xmi:type="uml:LiteralInteger" xmi:id="EAID_LI000011_101D_4a84_968E_0899138E8BEB" value="1"/>
+					<upperValue xmi:type="uml:LiteralInteger" xmi:id="EAID_LI000012_101D_4a84_968E_0899138E8BEB" value="1"/>
+					<type xmi:idref="EAJava_boolean"/>
+				</ownedAttribute>
+				<ownedAttribute xmi:type="uml:Property" xmi:id="EAID_dstAFE882_A52B_45ff_B036_FB2ABF4065D3" visibility="public" association="EAID_6DAFE882_A52B_45ff_B036_FB2ABF4065D3" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
+					<type xmi:idref="EAID_5D55FA94_67FE_4397_B58D_A518B40620AB"/>
+				</ownedAttribute>
+				<generalization xmi:type="uml:Generalization" xmi:id="EAID_E54B8207_4370_4456_8EF2_0B468B4FC21B" general="EAID_AF2B79EB_E7D1_4907_ADD6_6E7D0DA05238" isSubstitutable="true"/>
+			</packagedElement>
+			<packagedElement xmi:type="uml:Association" xmi:id="EAID_6DAFE882_A52B_45ff_B036_FB2ABF4065D3" visibility="public">
+				<memberEnd xmi:idref="EAID_dstAFE882_A52B_45ff_B036_FB2ABF4065D3"/>
+				<memberEnd xmi:idref="EAID_srcAFE882_A52B_45ff_B036_FB2ABF4065D3"/>
+				<ownedEnd xmi:type="uml:Property" xmi:id="EAID_srcAFE882_A52B_45ff_B036_FB2ABF4065D3" visibility="public" association="EAID_6DAFE882_A52B_45ff_B036_FB2ABF4065D3" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="composite">
+					<type xmi:idref="EAID_23A6DBF5_C595_4d11_9C3B_A0ED6B6DDEC4"/>
+				</ownedEnd>
+			</packagedElement>
+			<packagedElement xmi:type="uml:Association" xmi:id="EAID_85029523_1676_4608_AF19_BB27BBE4ECA8" name="sends control command to" visibility="public">
+				<memberEnd xmi:idref="EAID_dst029523_1676_4608_AF19_BB27BBE4ECA8"/>
+				<memberEnd xmi:idref="EAID_src029523_1676_4608_AF19_BB27BBE4ECA8"/>
+				<ownedEnd xmi:type="uml:Property" xmi:id="EAID_src029523_1676_4608_AF19_BB27BBE4ECA8" visibility="public" association="EAID_85029523_1676_4608_AF19_BB27BBE4ECA8" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
+					<type xmi:idref="EAID_1136409F_5DFB_4f0d_8EF3_0F5BC0109493"/>
+				</ownedEnd>
+				<ownedEnd xmi:type="uml:Property" xmi:id="EAID_dst029523_1676_4608_AF19_BB27BBE4ECA8" visibility="public" association="EAID_85029523_1676_4608_AF19_BB27BBE4ECA8" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
+					<type xmi:idref="EAID_23A6DBF5_C595_4d11_9C3B_A0ED6B6DDEC4"/>
+				</ownedEnd>
+			</packagedElement>
+			<packagedElement xmi:type="uml:Class" xmi:id="EAID_12B5A8D3_47AC_4ca6_90F2_90229C74D63C" name="PassengerWindow" visibility="public">
+				<generalization xmi:type="uml:Generalization" xmi:id="EAID_8B6EE833_DA9E_41dc_911E_7B185F3030EF" general="EAID_5D55FA94_67FE_4397_B58D_A518B40620AB" isSubstitutable="true"/>
+				<ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ACB16C2D_4D05_4c7e_A787_79DBF06E07C7" visibility="public" aggregation="composite" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false">
+					<type xmi:idref="EAID_2342C2DA_FEBF_408b_8224_EE762EADEB79"/>
+					<lowerValue xmi:type="uml:LiteralInteger" xmi:id="EAID_LI000015_4D05_4c7e_A787_79DBF06E07C7" value="1"/>
+					<upperValue xmi:type="uml:LiteralInteger" xmi:id="EAID_LI000016_4D05_4c7e_A787_79DBF06E07C7" value="1"/>
+				</ownedAttribute>
+			</packagedElement>
+			<packagedElement xmi:type="uml:Association" xmi:id="EAID_2BA72E63_6DDC_4330_9FC7_EA5B20B0D91F" visibility="public">
+				<memberEnd xmi:idref="EAID_dstA72E63_6DDC_4330_9FC7_EA5B20B0D91F"/>
+				<memberEnd xmi:idref="EAID_srcA72E63_6DDC_4330_9FC7_EA5B20B0D91F"/>
+				<ownedEnd xmi:type="uml:Property" xmi:id="EAID_srcA72E63_6DDC_4330_9FC7_EA5B20B0D91F" visibility="public" association="EAID_2BA72E63_6DDC_4330_9FC7_EA5B20B0D91F" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="composite">
+					<type xmi:idref="EAID_2342C2DA_FEBF_408b_8224_EE762EADEB79"/>
+					<lowerValue xmi:type="uml:LiteralInteger" xmi:id="EAID_LI000013__6DDC_4330_9FC7_EA5B20B0D91F" value="1"/>
+					<upperValue xmi:type="uml:LiteralInteger" xmi:id="EAID_LI000014__6DDC_4330_9FC7_EA5B20B0D91F" value="1"/>
+				</ownedEnd>
+			</packagedElement>
+			<packagedElement xmi:type="uml:Class" xmi:id="EAID_1136409F_5DFB_4f0d_8EF3_0F5BC0109493" name="PWC" visibility="public">
+				<ownedAttribute xmi:type="uml:Property" xmi:id="EAID_5DA19728_D942_48fe_B8A9_768653449672" name="spec" visibility="private" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false">
+					<lowerValue xmi:type="uml:LiteralInteger" xmi:id="EAID_LI000017_D942_48fe_B8A9_768653449672" value="1"/>
+					<upperValue xmi:type="uml:LiteralInteger" xmi:id="EAID_LI000018_D942_48fe_B8A9_768653449672" value="1"/>
+					<type xmi:idref="EAJava_char"/>
+				</ownedAttribute>
+			</packagedElement>
+			<packagedElement xmi:type="uml:Association" xmi:id="EAID_A57924A1_8144_429c_8E9E_38627265E29E" visibility="public">
+				<memberEnd xmi:idref="EAID_dst7924A1_8144_429c_8E9E_38627265E29E"/>
+				<ownedEnd xmi:type="uml:Property" xmi:id="EAID_dst7924A1_8144_429c_8E9E_38627265E29E" visibility="public" association="EAID_A57924A1_8144_429c_8E9E_38627265E29E" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
+					<type xmi:idref="EAID_A2A69E46_249E_4ac8_8C99_08BE13E57FE1"/>
+					<lowerValue xmi:type="uml:LiteralInteger" xmi:id="EAID_LI000019__8144_429c_8E9E_38627265E29E" value="1"/>
+					<upperValue xmi:type="uml:LiteralInteger" xmi:id="EAID_LI000020__8144_429c_8E9E_38627265E29E" value="1"/>
+				</ownedEnd>
+				<memberEnd xmi:idref="EAID_src7924A1_8144_429c_8E9E_38627265E29E"/>
+				<ownedEnd xmi:type="uml:Property" xmi:id="EAID_src7924A1_8144_429c_8E9E_38627265E29E" visibility="public" association="EAID_A57924A1_8144_429c_8E9E_38627265E29E" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
+					<type xmi:idref="EAID_1136409F_5DFB_4f0d_8EF3_0F5BC0109493"/>
+					<lowerValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="EAID_LI000021__8144_429c_8E9E_38627265E29E" value="-1"/>
+					<upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="EAID_LI000022__8144_429c_8E9E_38627265E29E" value="-1"/>
+				</ownedEnd>
+			</packagedElement>
+			<packagedElement xmi:type="uml:Association" xmi:id="EAID_1DDB768B_AF5F_4899_AE64_FA22427EBF7A" name="sends input to" visibility="public">
+				<memberEnd xmi:idref="EAID_dstDB768B_AF5F_4899_AE64_FA22427EBF7A"/>
+				<memberEnd xmi:idref="EAID_srcDB768B_AF5F_4899_AE64_FA22427EBF7A"/>
+				<ownedEnd xmi:type="uml:Property" xmi:id="EAID_srcDB768B_AF5F_4899_AE64_FA22427EBF7A" visibility="public" association="EAID_1DDB768B_AF5F_4899_AE64_FA22427EBF7A" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
+					<type xmi:idref="EAID_2342C2DA_FEBF_408b_8224_EE762EADEB79"/>
+				</ownedEnd>
+				<ownedEnd xmi:type="uml:Property" xmi:id="EAID_dstDB768B_AF5F_4899_AE64_FA22427EBF7A" visibility="public" association="EAID_1DDB768B_AF5F_4899_AE64_FA22427EBF7A" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
+					<type xmi:idref="EAID_1136409F_5DFB_4f0d_8EF3_0F5BC0109493"/>
+				</ownedEnd>
+			</packagedElement>
+			<packagedElement xmi:type="uml:Class" xmi:id="EAID_2342C2DA_FEBF_408b_8224_EE762EADEB79" name="RockerSwitch" visibility="public">
+				<ownedAttribute xmi:type="uml:Property" xmi:id="EAID_dstA72E63_6DDC_4330_9FC7_EA5B20B0D91F" visibility="public" association="EAID_2BA72E63_6DDC_4330_9FC7_EA5B20B0D91F" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
+					<type xmi:idref="EAID_12B5A8D3_47AC_4ca6_90F2_90229C74D63C"/>
+				</ownedAttribute>
+				<ownedAttribute xmi:type="uml:Property" xmi:id="EAID_dstE1993E_F519_4b00_87EB_083A7E116EB7" visibility="public" association="EAID_A4E1993E_F519_4b00_87EB_083A7E116EB7" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
+					<type xmi:idref="EAID_01EECE35_2F36_4b19_8CB2_E0C064310DD7"/>
+				</ownedAttribute>
+			</packagedElement>
+			<packagedElement xmi:type="uml:Class" xmi:id="EAID_A2A69E46_249E_4ac8_8C99_08BE13E57FE1" name="Vendor" visibility="public"/>
+			<packagedElement xmi:type="uml:Class" xmi:id="EAID_5D55FA94_67FE_4397_B58D_A518B40620AB" name="Window" visibility="public">
+				<ownedAttribute xmi:type="uml:Property" xmi:id="EAID_A46EEF47_DB89_4711_905D_529066A24DB8" visibility="public" aggregation="composite" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false">
+					<type xmi:idref="EAID_23A6DBF5_C595_4d11_9C3B_A0ED6B6DDEC4"/>
+				</ownedAttribute>
+			</packagedElement>
+			<packagedElement xmi:type="uml:Signal" xmi:id="EAID_C0440178_7963_4fb8_AC76_30A6DD1598C9" name="active signal" visibility="public"/>
+			<packagedElement xmi:type="uml:Signal" xmi:id="EAID_1EAB224A_40FC_4043_8D89_5366C1D4860C" name="lower" visibility="public"/>
+			<packagedElement xmi:type="uml:Signal" xmi:id="EAID_3C666C21_58B8_4d80_9609_13B69606A259" name="raise" visibility="public"/>
+		</packagedElement>
+	</uml:Model>
+	<xmi:Extension extender="Enterprise Architect" extenderID="6.5">
+		<elements>
+			<element xmi:idref="EAPK_F924D2EA_15E1_478c_BEFE_CD60C1B222DC" xmi:type="uml:Package" name="PWC_DomainModel" scope="public">
+				<model package2="EAID_F924D2EA_15E1_478c_BEFE_CD60C1B222DC" package="EAPK_FA69A423_37E5_4c35_B982_0849B8820AB3" tpos="2" ea_localid="9" ea_eleType="package"/>
+				<properties isSpecification="false" sType="Package" nType="0" scope="public"/>
+				<project author="pkalenda" version="1.0" phase="1.0" created="2021-01-22 09:27:59" modified="2021-01-22 09:27:59" complexity="1" status="Proposed"/>
+				<code gentype="Java"/>
+				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+				<tags/>
+				<xrefs/>
+				<extendedProperties tagged="0" package_name="Power Window Controller"/>
+				<packageproperties version="1.0" tpos="2"/>
+				<paths/>
+				<times created="2021-01-22 09:27:59" modified="2021-01-22 09:27:59" lastloaddate="2021-08-01 17:12:00" lastsavedate="2021-08-01 17:12:00"/>
+				<flags iscontrolled="0" isprotected="0" batchsave="0" batchload="0" usedtd="0" logxml="0"/>
+			</element>
+			<element xmi:idref="EAID_01EECE35_2F36_4b19_8CB2_E0C064310DD7" xmi:type="uml:Class" name="DriverWindow" scope="public">
+				<model package="EAPK_F924D2EA_15E1_478c_BEFE_CD60C1B222DC" tpos="0" ea_localid="77" ea_eleType="element"/>
+				<properties isSpecification="false" sType="Class" nType="0" scope="public" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
+				<project author="pkalenda" version="1.0" phase="1.0" created="2021-08-04 10:48:08" modified="2025-07-04 15:14:42" complexity="1" status="Proposed"/>
+				<code gentype="Java"/>
+				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+				<tags/>
+				<xrefs/>
+				<extendedProperties tagged="0" package_name="PWC_DomainModel"/>
+				<links>
+					<Generalization xmi:id="EAID_7EE6EB76_0AEE_46eb_A3F2_FBDE814D57DB" start="EAID_01EECE35_2F36_4b19_8CB2_E0C064310DD7" end="EAID_5D55FA94_67FE_4397_B58D_A518B40620AB"/>
+					<Aggregation xmi:id="EAID_A4E1993E_F519_4b00_87EB_083A7E116EB7" start="EAID_2342C2DA_FEBF_408b_8224_EE762EADEB79" end="EAID_01EECE35_2F36_4b19_8CB2_E0C064310DD7"/>
+				</links>
+			</element>
+			<element xmi:idref="EAID_D7075BD0_521C_498e_B02A_FB2EBCA340CA" xmi:type="uml:Part" scope="public">
+				<model package="EAPK_F924D2EA_15E1_478c_BEFE_CD60C1B222DC" owner="EAID_01EECE35_2F36_4b19_8CB2_E0C064310DD7" tpos="0" ea_localid="79" ea_eleType="element"/>
+				<properties isSpecification="false" sType="Part" nType="0" scope="public"/>
+				<project author="pkalenda" version="1.0" phase="1.0" created="2021-08-04 10:50:57" modified="2021-08-04 10:55:07" complexity="1" status="Proposed"/>
+				<code gentype="Java"/>
+				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+				<tags/>
+				<xrefs value="$XREFPROP=$XID={86155896-8ae4-4468-8e81-529342eedc0a}$XID;$NAM=CustomProperties$NAM;$TYP=element property$TYP;$VIS=Public$VIS;$PAR=0$PAR;$DES=@PROP=@NAME=_connectorRef@ENDNAME;@TYPE=string@ENDTYPE;@VALU=&lt;SOURCE&gt;@ENDVALU;@PRMT=@ENDPRMT;@ENDPROP;@PROP=@NAME=isReference@ENDNAME;@TYPE=boolean@ENDTYPE;@VALU=0@ENDVALU;@PRMT=@ENDPRMT;@ENDPROP;$DES;$CLT={D7075BD0-521C-498e-B02A-FB2EBCA340CA}$CLT;$SUP={A4E1993E-F519-4b00-87EB-083A7E116EB7}$SUP;$ENDXREF;"/>
+				<extendedProperties tagged="0" package_name="PWC_DomainModel" multiplicity="2" propertyType="{2342C2DA-FEBF-408b-8224-EE762EADEB79}"/>
+			</element>
+			<element xmi:idref="EAID_AF2B79EB_E7D1_4907_ADD6_6E7D0DA05238" xmi:type="uml:Class" name="ElectricalDevice" scope="public">
+				<model package="EAPK_F924D2EA_15E1_478c_BEFE_CD60C1B222DC" tpos="0" ea_localid="223" ea_eleType="element"/>
+				<properties isSpecification="false" sType="Class" nType="0" scope="public" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
+				<project author="unkwn" version="1.0" phase="1.0" created="2025-07-04 15:13:09" modified="2025-07-04 15:13:16" complexity="1" status="Proposed"/>
+				<code gentype="Java"/>
+				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+				<tags/>
+				<xrefs/>
+				<extendedProperties tagged="0" package_name="PWC_DomainModel"/>
+				<links>
+					<Generalization xmi:id="EAID_88762C44_7D6F_4739_9865_8EA71FFF8678" start="EAID_2A33763C_DE84_4b49_A5F2_7C3449CF8C27" end="EAID_AF2B79EB_E7D1_4907_ADD6_6E7D0DA05238"/>
+					<Generalization xmi:id="EAID_E54B8207_4370_4456_8EF2_0B468B4FC21B" start="EAID_23A6DBF5_C595_4d11_9C3B_A0ED6B6DDEC4" end="EAID_AF2B79EB_E7D1_4907_ADD6_6E7D0DA05238"/>
+				</links>
+			</element>
+			<element xmi:idref="EAID_2BCE4C62_A15F_4c71_A766_87521BBF1E9A" xmi:type="uml:Class" name="ElectricHeater" scope="public">
+				<model package="EAPK_F924D2EA_15E1_478c_BEFE_CD60C1B222DC" tpos="0" ea_localid="226" ea_eleType="element"/>
+				<properties isSpecification="false" sType="Class" nType="0" scope="public" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
+				<project author="unkwn" version="1.0" phase="1.0" created="2025-07-04 16:57:06" modified="2025-07-04 16:57:11" complexity="1" status="Proposed"/>
+				<code gentype="Java"/>
+				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+				<tags/>
+				<xrefs/>
+				<extendedProperties tagged="0" package_name="PWC_DomainModel"/>
+				<links>
+					<Association xmi:id="EAID_4356FFB5_0AAC_4efd_AB33_669A09DDA4B4" start="EAID_2BCE4C62_A15F_4c71_A766_87521BBF1E9A" end="EAID_5D55FA94_67FE_4397_B58D_A518B40620AB"/>
+					<Association xmi:id="EAID_A3D91AAF_B60E_4e6a_8166_C8D6ABCC3819" start="EAID_1136409F_5DFB_4f0d_8EF3_0F5BC0109493" end="EAID_2BCE4C62_A15F_4c71_A766_87521BBF1E9A"/>
+				</links>
+			</element>
+			<element xmi:idref="EAID_2A33763C_DE84_4b49_A5F2_7C3449CF8C27" xmi:type="uml:Class" name="ElectricHeater" scope="public">
+				<model package="EAPK_F924D2EA_15E1_478c_BEFE_CD60C1B222DC" tpos="0" ea_localid="227" ea_eleType="element"/>
+				<properties isSpecification="false" sType="Class" nType="0" scope="public" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
+				<project author="unkwn" version="1.0" phase="1.0" created="2025-07-04 17:09:40" modified="2025-07-04 17:09:55" complexity="1" status="Proposed"/>
+				<code gentype="Java"/>
+				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+				<tags/>
+				<xrefs/>
+				<extendedProperties tagged="0" package_name="PWC_DomainModel"/>
+				<links>
+					<Generalization xmi:id="EAID_88762C44_7D6F_4739_9865_8EA71FFF8678" start="EAID_2A33763C_DE84_4b49_A5F2_7C3449CF8C27" end="EAID_AF2B79EB_E7D1_4907_ADD6_6E7D0DA05238"/>
+					<Association xmi:id="EAID_0E5BF317_3915_4844_8E67_2FE201F87470" start="EAID_5D55FA94_67FE_4397_B58D_A518B40620AB" end="EAID_2A33763C_DE84_4b49_A5F2_7C3449CF8C27"/>
+					<Association xmi:id="EAID_716B2537_D05A_4e23_B914_1D7847400AB4" start="EAID_1136409F_5DFB_4f0d_8EF3_0F5BC0109493" end="EAID_2A33763C_DE84_4b49_A5F2_7C3449CF8C27"/>
+				</links>
+			</element>
+			<element xmi:idref="EAID_23A6DBF5_C595_4d11_9C3B_A0ED6B6DDEC4" xmi:type="uml:Class" name="ElectricMotor" scope="public">
+				<model package="EAPK_F924D2EA_15E1_478c_BEFE_CD60C1B222DC" tpos="0" ea_localid="74" ea_eleType="element"/>
+				<properties isSpecification="false" sType="Class" nType="0" scope="public" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
+				<project author="pkalenda" version="1.0" phase="1.0" created="2021-08-04 10:40:39" modified="2025-07-04 15:14:34" complexity="1" status="Proposed"/>
+				<code gentype="Java"/>
+				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+				<tags/>
+				<xrefs/>
+				<extendedProperties tagged="0" package_name="PWC_DomainModel"/>
+				<attributes>
+					<attribute xmi:idref="EAID_153DC502_9C44_4b23_ADE8_09312B6D3596" name="power" scope="Private">
+						<initial/>
+						<documentation/>
+						<model ea_localid="134" ea_guid="{153DC502-9C44-4b23-ADE8-09312B6D3596}"/>
+						<properties type="int" collection="false" static="0" duplicates="0" changeability="changeable"/>
+						<coords ordered="0"/>
+						<containment containment="Not Specified" position="0"/>
+						<stereotype/>
+						<bounds lower="1" upper="1"/>
+						<options/>
+						<style/>
+						<styleex value="volatile=0;"/>
+						<tags/>
+						<xrefs/>
+					</attribute>
+					<attribute xmi:idref="EAID_E27D3922_101D_4a84_968E_0899138E8BEB" name="type" scope="Private">
+						<initial/>
+						<documentation/>
+						<model ea_localid="137" ea_guid="{E27D3922-101D-4a84-968E-0899138E8BEB}"/>
+						<properties type="boolean" collection="false" static="0" duplicates="0" changeability="changeable"/>
+						<coords ordered="0"/>
+						<containment containment="Not Specified" position="1"/>
+						<stereotype/>
+						<bounds lower="1" upper="1"/>
+						<options/>
+						<style/>
+						<styleex value="volatile=0;"/>
+						<tags/>
+						<xrefs/>
+					</attribute>
+				</attributes>
+				<links>
+					<Aggregation xmi:id="EAID_6DAFE882_A52B_45ff_B036_FB2ABF4065D3" start="EAID_23A6DBF5_C595_4d11_9C3B_A0ED6B6DDEC4" end="EAID_5D55FA94_67FE_4397_B58D_A518B40620AB"/>
+					<Generalization xmi:id="EAID_E54B8207_4370_4456_8EF2_0B468B4FC21B" start="EAID_23A6DBF5_C595_4d11_9C3B_A0ED6B6DDEC4" end="EAID_AF2B79EB_E7D1_4907_ADD6_6E7D0DA05238"/>
+					<Association xmi:id="EAID_85029523_1676_4608_AF19_BB27BBE4ECA8" start="EAID_1136409F_5DFB_4f0d_8EF3_0F5BC0109493" end="EAID_23A6DBF5_C595_4d11_9C3B_A0ED6B6DDEC4"/>
+				</links>
+			</element>
+			<element xmi:idref="EAID_12B5A8D3_47AC_4ca6_90F2_90229C74D63C" xmi:type="uml:Class" name="PassengerWindow" scope="public">
+				<model package="EAPK_F924D2EA_15E1_478c_BEFE_CD60C1B222DC" tpos="0" ea_localid="78" ea_eleType="element"/>
+				<properties isSpecification="false" sType="Class" nType="0" scope="public" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
+				<project author="pkalenda" version="1.0" phase="1.0" created="2021-08-04 10:48:37" modified="2025-07-04 15:14:46" complexity="1" status="Proposed"/>
+				<code gentype="Java"/>
+				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+				<tags/>
+				<xrefs/>
+				<extendedProperties tagged="0" package_name="PWC_DomainModel"/>
+				<links>
+					<Generalization xmi:id="EAID_8B6EE833_DA9E_41dc_911E_7B185F3030EF" start="EAID_12B5A8D3_47AC_4ca6_90F2_90229C74D63C" end="EAID_5D55FA94_67FE_4397_B58D_A518B40620AB"/>
+					<Aggregation xmi:id="EAID_2BA72E63_6DDC_4330_9FC7_EA5B20B0D91F" start="EAID_2342C2DA_FEBF_408b_8224_EE762EADEB79" end="EAID_12B5A8D3_47AC_4ca6_90F2_90229C74D63C"/>
+				</links>
+			</element>
+			<element xmi:idref="EAID_ACB16C2D_4D05_4c7e_A787_79DBF06E07C7" xmi:type="uml:Part" scope="public">
+				<model package="EAPK_F924D2EA_15E1_478c_BEFE_CD60C1B222DC" owner="EAID_12B5A8D3_47AC_4ca6_90F2_90229C74D63C" tpos="0" ea_localid="80" ea_eleType="element"/>
+				<properties isSpecification="false" sType="Part" nType="0" scope="public"/>
+				<project author="pkalenda" version="1.0" phase="1.0" created="2021-08-04 10:51:08" modified="2021-08-04 10:53:00" complexity="1" status="Proposed"/>
+				<code gentype="Java"/>
+				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+				<tags/>
+				<xrefs value="$XREFPROP=$XID={3e8e7470-1c84-47de-a386-1cd64e8ba76b}$XID;$NAM=CustomProperties$NAM;$TYP=element property$TYP;$VIS=Public$VIS;$PAR=0$PAR;$DES=@PROP=@NAME=_connectorRef@ENDNAME;@TYPE=string@ENDTYPE;@VALU=&lt;SOURCE&gt;@ENDVALU;@PRMT=@ENDPRMT;@ENDPROP;@PROP=@NAME=isReference@ENDNAME;@TYPE=boolean@ENDTYPE;@VALU=0@ENDVALU;@PRMT=@ENDPRMT;@ENDPROP;$DES;$CLT={ACB16C2D-4D05-4c7e-A787-79DBF06E07C7}$CLT;$SUP={2BA72E63-6DDC-4330-9FC7-EA5B20B0D91F}$SUP;$ENDXREF;"/>
+				<extendedProperties tagged="0" package_name="PWC_DomainModel" multiplicity="1" propertyType="{2342C2DA-FEBF-408b-8224-EE762EADEB79}"/>
+			</element>
+			<element xmi:idref="EAID_1136409F_5DFB_4f0d_8EF3_0F5BC0109493" xmi:type="uml:Class" name="PWC" scope="public">
+				<model package="EAPK_F924D2EA_15E1_478c_BEFE_CD60C1B222DC" tpos="0" ea_localid="72" ea_eleType="element"/>
+				<properties documentation="This is the PWC System." isSpecification="false" sType="Class" nType="0" alias="Power Window Controller" scope="public" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
+				<project author="pkalenda" version="1.0" phase="1.0" created="2021-08-04 10:02:26" modified="2021-08-04 10:33:51" complexity="1" status="Proposed"/>
+				<code gentype="Java"/>
+				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+				<tags/>
+				<xrefs/>
+				<extendedProperties tagged="0" package_name="PWC_DomainModel"/>
+				<attributes>
+					<attribute xmi:idref="EAID_5DA19728_D942_48fe_B8A9_768653449672" name="spec" scope="Private">
+						<initial/>
+						<documentation/>
+						<model ea_localid="136" ea_guid="{5DA19728-D942-48fe-B8A9-768653449672}"/>
+						<properties type="char" collection="false" static="0" duplicates="0" changeability="changeable"/>
+						<coords ordered="0"/>
+						<containment containment="Not Specified" position="0"/>
+						<stereotype/>
+						<bounds lower="1" upper="1"/>
+						<options/>
+						<style/>
+						<styleex value="volatile=0;"/>
+						<tags/>
+						<xrefs/>
+					</attribute>
+				</attributes>
+				<links>
+					<Association xmi:id="EAID_716B2537_D05A_4e23_B914_1D7847400AB4" start="EAID_1136409F_5DFB_4f0d_8EF3_0F5BC0109493" end="EAID_2A33763C_DE84_4b49_A5F2_7C3449CF8C27"/>
+					<Association xmi:id="EAID_85029523_1676_4608_AF19_BB27BBE4ECA8" start="EAID_1136409F_5DFB_4f0d_8EF3_0F5BC0109493" end="EAID_23A6DBF5_C595_4d11_9C3B_A0ED6B6DDEC4"/>
+					<Association xmi:id="EAID_A3D91AAF_B60E_4e6a_8166_C8D6ABCC3819" start="EAID_1136409F_5DFB_4f0d_8EF3_0F5BC0109493" end="EAID_2BCE4C62_A15F_4c71_A766_87521BBF1E9A"/>
+					<Association xmi:id="EAID_A57924A1_8144_429c_8E9E_38627265E29E" start="EAID_1136409F_5DFB_4f0d_8EF3_0F5BC0109493" end="EAID_A2A69E46_249E_4ac8_8C99_08BE13E57FE1"/>
+					<Association xmi:id="EAID_1DDB768B_AF5F_4899_AE64_FA22427EBF7A" start="EAID_2342C2DA_FEBF_408b_8224_EE762EADEB79" end="EAID_1136409F_5DFB_4f0d_8EF3_0F5BC0109493"/>
+				</links>
+			</element>
+			<element xmi:idref="EAID_2342C2DA_FEBF_408b_8224_EE762EADEB79" xmi:type="uml:Class" name="RockerSwitch" scope="public">
+				<model package="EAPK_F924D2EA_15E1_478c_BEFE_CD60C1B222DC" tpos="0" ea_localid="73" ea_eleType="element"/>
+				<properties isSpecification="false" sType="Class" nType="0" scope="public" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
+				<project author="pkalenda" version="1.0" phase="1.0" created="2021-08-04 10:07:09" modified="2025-07-04 15:14:49" complexity="1" status="Proposed"/>
+				<code gentype="Java"/>
+				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+				<tags/>
+				<xrefs/>
+				<extendedProperties tagged="0" package_name="PWC_DomainModel"/>
+				<links>
+					<Association xmi:id="EAID_1DDB768B_AF5F_4899_AE64_FA22427EBF7A" start="EAID_2342C2DA_FEBF_408b_8224_EE762EADEB79" end="EAID_1136409F_5DFB_4f0d_8EF3_0F5BC0109493"/>
+					<Aggregation xmi:id="EAID_2BA72E63_6DDC_4330_9FC7_EA5B20B0D91F" start="EAID_2342C2DA_FEBF_408b_8224_EE762EADEB79" end="EAID_12B5A8D3_47AC_4ca6_90F2_90229C74D63C"/>
+					<Aggregation xmi:id="EAID_A4E1993E_F519_4b00_87EB_083A7E116EB7" start="EAID_2342C2DA_FEBF_408b_8224_EE762EADEB79" end="EAID_01EECE35_2F36_4b19_8CB2_E0C064310DD7"/>
+				</links>
+			</element>
+			<element xmi:idref="EAID_A2A69E46_249E_4ac8_8C99_08BE13E57FE1" xmi:type="uml:Class" name="Vendor" scope="public">
+				<model package="EAPK_F924D2EA_15E1_478c_BEFE_CD60C1B222DC" tpos="0" ea_localid="225" ea_eleType="element"/>
+				<properties isSpecification="false" sType="Class" nType="0" scope="public" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
+				<project author="unkwn" version="1.0" phase="1.0" created="2025-07-04 16:10:50" modified="2025-07-04 16:10:53" complexity="1" status="Proposed"/>
+				<code gentype="Java"/>
+				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+				<tags/>
+				<xrefs/>
+				<extendedProperties tagged="0" package_name="PWC_DomainModel"/>
+				<links>
+					<Association xmi:id="EAID_A57924A1_8144_429c_8E9E_38627265E29E" start="EAID_1136409F_5DFB_4f0d_8EF3_0F5BC0109493" end="EAID_A2A69E46_249E_4ac8_8C99_08BE13E57FE1"/>
+				</links>
+			</element>
+			<element xmi:idref="EAID_5D55FA94_67FE_4397_B58D_A518B40620AB" xmi:type="uml:Class" name="Window" scope="public">
+				<model package="EAPK_F924D2EA_15E1_478c_BEFE_CD60C1B222DC" tpos="0" ea_localid="75" ea_eleType="element"/>
+				<properties isSpecification="false" sType="Class" nType="0" scope="public" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
+				<project author="pkalenda" version="1.0" phase="1.0" created="2021-08-04 10:44:27" modified="2021-08-04 10:44:33" complexity="1" status="Proposed"/>
+				<code gentype="Java"/>
+				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+				<tags/>
+				<xrefs/>
+				<extendedProperties tagged="0" package_name="PWC_DomainModel"/>
+				<links>
+					<Association xmi:id="EAID_0E5BF317_3915_4844_8E67_2FE201F87470" start="EAID_5D55FA94_67FE_4397_B58D_A518B40620AB" end="EAID_2A33763C_DE84_4b49_A5F2_7C3449CF8C27"/>
+					<Association xmi:id="EAID_4356FFB5_0AAC_4efd_AB33_669A09DDA4B4" start="EAID_2BCE4C62_A15F_4c71_A766_87521BBF1E9A" end="EAID_5D55FA94_67FE_4397_B58D_A518B40620AB"/>
+					<Aggregation xmi:id="EAID_6DAFE882_A52B_45ff_B036_FB2ABF4065D3" start="EAID_23A6DBF5_C595_4d11_9C3B_A0ED6B6DDEC4" end="EAID_5D55FA94_67FE_4397_B58D_A518B40620AB"/>
+					<Generalization xmi:id="EAID_7EE6EB76_0AEE_46eb_A3F2_FBDE814D57DB" start="EAID_01EECE35_2F36_4b19_8CB2_E0C064310DD7" end="EAID_5D55FA94_67FE_4397_B58D_A518B40620AB"/>
+					<Generalization xmi:id="EAID_8B6EE833_DA9E_41dc_911E_7B185F3030EF" start="EAID_12B5A8D3_47AC_4ca6_90F2_90229C74D63C" end="EAID_5D55FA94_67FE_4397_B58D_A518B40620AB"/>
+				</links>
+			</element>
+			<element xmi:idref="EAID_A46EEF47_DB89_4711_905D_529066A24DB8" xmi:type="uml:Part" scope="public">
+				<model package="EAPK_F924D2EA_15E1_478c_BEFE_CD60C1B222DC" owner="EAID_5D55FA94_67FE_4397_B58D_A518B40620AB" tpos="0" ea_localid="76" ea_eleType="element"/>
+				<properties isSpecification="false" sType="Part" nType="0" scope="public"/>
+				<project author="pkalenda" version="1.0" phase="1.0" created="2021-08-04 10:45:47" modified="2021-08-04 10:45:47" complexity="1" status="Proposed"/>
+				<code gentype="Java"/>
+				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+				<tags/>
+				<xrefs value="$XREFPROP=$XID={0768bcd3-6a47-41ea-be5b-35c9be520cdb}$XID;$NAM=CustomProperties$NAM;$TYP=element property$TYP;$VIS=Public$VIS;$PAR=0$PAR;$DES=@PROP=@NAME=_connectorRef@ENDNAME;@TYPE=string@ENDTYPE;@VALU=&lt;SOURCE&gt;@ENDVALU;@PRMT=@ENDPRMT;@ENDPROP;@PROP=@NAME=isReference@ENDNAME;@TYPE=boolean@ENDTYPE;@VALU=0@ENDVALU;@PRMT=@ENDPRMT;@ENDPROP;$DES;$CLT={A46EEF47-DB89-4711-905D-529066A24DB8}$CLT;$SUP={AE087BE4-940D-4790-9879-ED78062106BE}$SUP;$ENDXREF;"/>
+				<extendedProperties tagged="0" package_name="PWC_DomainModel" propertyType="{23A6DBF5-C595-4d11-9C3B-A0ED6B6DDEC4}"/>
+			</element>
+			<element xmi:idref="EAID_C0440178_7963_4fb8_AC76_30A6DD1598C9" xmi:type="uml:Signal" name="active signal" scope="public">
+				<model package="EAPK_F924D2EA_15E1_478c_BEFE_CD60C1B222DC" tpos="0" ea_localid="10" ea_eleType="element"/>
+				<properties isSpecification="false" sType="Signal" nType="0" scope="public" isRoot="false" isLeaf="false" isAbstract="false"/>
+				<project author="pkalenda" version="1.1" phase="1.0" created="2021-01-22 09:37:52" modified="2021-01-22 14:57:01" complexity="1" status="Proposed"/>
+				<code gentype="Java"/>
+				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+				<tags/>
+				<xrefs/>
+				<extendedProperties tagged="0" package_name="PWC_DomainModel"/>
+			</element>
+			<element xmi:idref="EAID_1EAB224A_40FC_4043_8D89_5366C1D4860C" xmi:type="uml:Signal" name="lower" scope="public">
+				<model package="EAPK_F924D2EA_15E1_478c_BEFE_CD60C1B222DC" tpos="0" ea_localid="12" ea_eleType="element"/>
+				<properties isSpecification="false" sType="Signal" nType="0" scope="public" isRoot="false" isLeaf="false" isAbstract="false"/>
+				<project author="pkalenda" version="1.0" phase="1.0" created="2021-01-22 09:38:11" modified="2021-01-22 09:38:13" complexity="1" status="Proposed"/>
+				<code gentype="Java"/>
+				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+				<tags/>
+				<xrefs/>
+				<extendedProperties tagged="0" package_name="PWC_DomainModel"/>
+			</element>
+			<element xmi:idref="EAID_3C666C21_58B8_4d80_9609_13B69606A259" xmi:type="uml:Signal" name="raise" scope="public">
+				<model package="EAPK_F924D2EA_15E1_478c_BEFE_CD60C1B222DC" tpos="0" ea_localid="11" ea_eleType="element"/>
+				<properties isSpecification="false" sType="Signal" nType="0" scope="public" isRoot="false" isLeaf="false" isAbstract="false"/>
+				<project author="pkalenda" version="1.1" phase="1.0" created="2021-01-22 09:38:01" modified="2021-01-22 14:57:16" complexity="1" status="Proposed"/>
+				<code gentype="Java"/>
+				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+				<tags/>
+				<xrefs/>
+				<extendedProperties tagged="0" package_name="PWC_DomainModel"/>
+			</element>
+		</elements>
+		<connectors>
+			<connector xmi:idref="EAID_7EE6EB76_0AEE_46eb_A3F2_FBDE814D57DB">
+				<source xmi:idref="EAID_01EECE35_2F36_4b19_8CB2_E0C064310DD7">
+					<model ea_localid="77" type="Class" name="DriverWindow"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</source>
+				<target xmi:idref="EAID_5D55FA94_67FE_4397_B58D_A518B40620AB">
+					<model ea_localid="75" type="Class" name="Window"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</target>
+				<model ea_localid="132"/>
+				<properties ea_type="Generalization" direction="Source -&gt; Destination"/>
+				<parameterSubstitutions/>
+				<documentation/>
+				<appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+				<labels/>
+				<extendedProperties virtualInheritance="0"/>
+				<style/>
+				<xrefs/>
+				<tags/>
+			</connector>
+			<connector xmi:idref="EAID_A4E1993E_F519_4b00_87EB_083A7E116EB7">
+				<source xmi:idref="EAID_2342C2DA_FEBF_408b_8224_EE762EADEB79">
+					<model ea_localid="73" type="Class" name="RockerSwitch"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type multiplicity="2" aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</source>
+				<target xmi:idref="EAID_01EECE35_2F36_4b19_8CB2_E0C064310DD7">
+					<model ea_localid="77" type="Class" name="DriverWindow"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="composite" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Unspecified;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</target>
+				<model ea_localid="46"/>
+				<properties ea_type="Aggregation" subtype="Strong" direction="Source -&gt; Destination"/>
+				<modifiers isRoot="false" isLeaf="false"/>
+				<documentation/>
+				<appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+				<labels lb="2"/>
+				<extendedProperties virtualInheritance="0"/>
+				<style/>
+				<xrefs/>
+				<tags/>
+			</connector>
+			<connector xmi:idref="EAID_88762C44_7D6F_4739_9865_8EA71FFF8678">
+				<source xmi:idref="EAID_2A33763C_DE84_4b49_A5F2_7C3449CF8C27">
+					<model ea_localid="227" type="Class" name="ElectricHeater"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</source>
+				<target xmi:idref="EAID_AF2B79EB_E7D1_4907_ADD6_6E7D0DA05238">
+					<model ea_localid="223" type="Class" name="ElectricalDevice"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</target>
+				<model ea_localid="142"/>
+				<properties ea_type="Generalization" direction="Source -&gt; Destination"/>
+				<parameterSubstitutions/>
+				<documentation/>
+				<appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+				<labels/>
+				<extendedProperties virtualInheritance="0"/>
+				<style/>
+				<xrefs/>
+				<tags/>
+			</connector>
+			<connector xmi:idref="EAID_E54B8207_4370_4456_8EF2_0B468B4FC21B">
+				<source xmi:idref="EAID_23A6DBF5_C595_4d11_9C3B_A0ED6B6DDEC4">
+					<model ea_localid="74" type="Class" name="ElectricMotor"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</source>
+				<target xmi:idref="EAID_AF2B79EB_E7D1_4907_ADD6_6E7D0DA05238">
+					<model ea_localid="223" type="Class" name="ElectricalDevice"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</target>
+				<model ea_localid="121"/>
+				<properties ea_type="Generalization" direction="Source -&gt; Destination"/>
+				<parameterSubstitutions/>
+				<documentation/>
+				<appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+				<labels/>
+				<extendedProperties virtualInheritance="0"/>
+				<style/>
+				<xrefs/>
+				<tags/>
+			</connector>
+			<connector xmi:idref="EAID_4356FFB5_0AAC_4efd_AB33_669A09DDA4B4">
+				<source xmi:idref="EAID_2BCE4C62_A15F_4c71_A766_87521BBF1E9A">
+					<model ea_localid="226" type="Class" name="ElectricHeater"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type multiplicity="0..1" aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Unspecified;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</source>
+				<target xmi:idref="EAID_5D55FA94_67FE_4397_B58D_A518B40620AB">
+					<model ea_localid="75" type="Class" name="Window"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type multiplicity="1" aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Unspecified;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</target>
+				<model ea_localid="137"/>
+				<properties ea_type="Association" direction="Unspecified"/>
+				<modifiers isRoot="false" isLeaf="false"/>
+				<parameterSubstitutions/>
+				<documentation/>
+				<appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+				<labels lb="0..1" rb="1"/>
+				<extendedProperties virtualInheritance="0"/>
+				<style/>
+				<xrefs/>
+				<tags/>
+			</connector>
+			<connector xmi:idref="EAID_A3D91AAF_B60E_4e6a_8166_C8D6ABCC3819" name="sends control command to">
+				<source xmi:idref="EAID_1136409F_5DFB_4f0d_8EF3_0F5BC0109493">
+					<model ea_localid="72" type="Class" name="PWC"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Unspecified;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</source>
+				<target xmi:idref="EAID_2BCE4C62_A15F_4c71_A766_87521BBF1E9A">
+					<model ea_localid="226" type="Class" name="ElectricHeater"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Unspecified;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</target>
+				<model ea_localid="136"/>
+				<properties ea_type="Association" direction="Unspecified"/>
+				<modifiers isRoot="false" isLeaf="false"/>
+				<parameterSubstitutions/>
+				<documentation/>
+				<appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+				<labels mt="sends control command to"/>
+				<extendedProperties virtualInheritance="0"/>
+				<style/>
+				<xrefs/>
+				<tags/>
+			</connector>
+			<connector xmi:idref="EAID_0E5BF317_3915_4844_8E67_2FE201F87470">
+				<source xmi:idref="EAID_5D55FA94_67FE_4397_B58D_A518B40620AB">
+					<model ea_localid="75" type="Class" name="Window"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type multiplicity="1" aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Unspecified;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</source>
+				<target xmi:idref="EAID_2A33763C_DE84_4b49_A5F2_7C3449CF8C27">
+					<model ea_localid="227" type="Class" name="ElectricHeater"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type multiplicity="0..1" aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Unspecified;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</target>
+				<model ea_localid="141"/>
+				<properties ea_type="Association" direction="Unspecified"/>
+				<modifiers isRoot="false" isLeaf="false"/>
+				<parameterSubstitutions/>
+				<documentation/>
+				<appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+				<labels lb="1" rb="0..1"/>
+				<extendedProperties virtualInheritance="0"/>
+				<style/>
+				<xrefs/>
+				<tags/>
+			</connector>
+			<connector xmi:idref="EAID_716B2537_D05A_4e23_B914_1D7847400AB4" name="sends control command to">
+				<source xmi:idref="EAID_1136409F_5DFB_4f0d_8EF3_0F5BC0109493">
+					<model ea_localid="72" type="Class" name="PWC"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Unspecified;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</source>
+				<target xmi:idref="EAID_2A33763C_DE84_4b49_A5F2_7C3449CF8C27">
+					<model ea_localid="227" type="Class" name="ElectricHeater"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Unspecified;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</target>
+				<model ea_localid="140"/>
+				<properties ea_type="Association" direction="Unspecified"/>
+				<modifiers isRoot="false" isLeaf="false"/>
+				<parameterSubstitutions/>
+				<documentation/>
+				<appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+				<labels mt="sends control command to"/>
+				<extendedProperties virtualInheritance="0"/>
+				<style/>
+				<xrefs/>
+				<tags/>
+			</connector>
+			<connector xmi:idref="EAID_6DAFE882_A52B_45ff_B036_FB2ABF4065D3">
+				<source xmi:idref="EAID_23A6DBF5_C595_4d11_9C3B_A0ED6B6DDEC4">
+					<model ea_localid="74" type="Class" name="ElectricMotor"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</source>
+				<target xmi:idref="EAID_5D55FA94_67FE_4397_B58D_A518B40620AB">
+					<model ea_localid="75" type="Class" name="Window"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="composite" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Unspecified;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</target>
+				<model ea_localid="127"/>
+				<properties ea_type="Aggregation" subtype="Strong" direction="Source -&gt; Destination"/>
+				<modifiers isRoot="false" isLeaf="false"/>
+				<documentation/>
+				<appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+				<labels/>
+				<extendedProperties virtualInheritance="0"/>
+				<style/>
+				<xrefs/>
+				<tags/>
+			</connector>
+			<connector xmi:idref="EAID_85029523_1676_4608_AF19_BB27BBE4ECA8" name="sends control command to">
+				<source xmi:idref="EAID_1136409F_5DFB_4f0d_8EF3_0F5BC0109493">
+					<model ea_localid="72" type="Class" name="PWC"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Unspecified;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</source>
+				<target xmi:idref="EAID_23A6DBF5_C595_4d11_9C3B_A0ED6B6DDEC4">
+					<model ea_localid="74" type="Class" name="ElectricMotor"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Unspecified;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</target>
+				<model ea_localid="42"/>
+				<properties ea_type="Association" direction="Unspecified"/>
+				<modifiers isRoot="false" isLeaf="false"/>
+				<parameterSubstitutions/>
+				<documentation/>
+				<appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+				<labels mt="sends control command to"/>
+				<extendedProperties virtualInheritance="0"/>
+				<style/>
+				<xrefs/>
+				<tags/>
+			</connector>
+			<connector xmi:idref="EAID_8B6EE833_DA9E_41dc_911E_7B185F3030EF">
+				<source xmi:idref="EAID_12B5A8D3_47AC_4ca6_90F2_90229C74D63C">
+					<model ea_localid="78" type="Class" name="PassengerWindow"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</source>
+				<target xmi:idref="EAID_5D55FA94_67FE_4397_B58D_A518B40620AB">
+					<model ea_localid="75" type="Class" name="Window"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</target>
+				<model ea_localid="133"/>
+				<properties ea_type="Generalization" direction="Source -&gt; Destination"/>
+				<parameterSubstitutions/>
+				<documentation/>
+				<appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+				<labels/>
+				<extendedProperties virtualInheritance="0"/>
+				<style/>
+				<xrefs/>
+				<tags/>
+			</connector>
+			<connector xmi:idref="EAID_2BA72E63_6DDC_4330_9FC7_EA5B20B0D91F">
+				<source xmi:idref="EAID_2342C2DA_FEBF_408b_8224_EE762EADEB79">
+					<model ea_localid="73" type="Class" name="RockerSwitch"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type multiplicity="1" aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</source>
+				<target xmi:idref="EAID_12B5A8D3_47AC_4ca6_90F2_90229C74D63C">
+					<model ea_localid="78" type="Class" name="PassengerWindow"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="composite" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Unspecified;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</target>
+				<model ea_localid="47"/>
+				<properties ea_type="Aggregation" subtype="Strong" direction="Source -&gt; Destination"/>
+				<modifiers isRoot="false" isLeaf="false"/>
+				<documentation/>
+				<appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+				<labels lb="1"/>
+				<extendedProperties virtualInheritance="0"/>
+				<style/>
+				<xrefs/>
+				<tags/>
+			</connector>
+			<connector xmi:idref="EAID_A57924A1_8144_429c_8E9E_38627265E29E">
+				<source xmi:idref="EAID_1136409F_5DFB_4f0d_8EF3_0F5BC0109493">
+					<model ea_localid="72" type="Class" name="PWC"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type multiplicity="*" aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Unspecified;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</source>
+				<target xmi:idref="EAID_A2A69E46_249E_4ac8_8C99_08BE13E57FE1">
+					<model ea_localid="225" type="Class" name="Vendor"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type multiplicity="1" aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Unspecified;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</target>
+				<model ea_localid="125"/>
+				<properties ea_type="Association" direction="Unspecified"/>
+				<modifiers isRoot="false" isLeaf="false"/>
+				<parameterSubstitutions/>
+				<documentation/>
+				<appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+				<labels lb="*" rb="1"/>
+				<extendedProperties virtualInheritance="0"/>
+				<style/>
+				<xrefs/>
+				<tags/>
+			</connector>
+			<connector xmi:idref="EAID_1DDB768B_AF5F_4899_AE64_FA22427EBF7A" name="sends input to">
+				<source xmi:idref="EAID_2342C2DA_FEBF_408b_8224_EE762EADEB79">
+					<model ea_localid="73" type="Class" name="RockerSwitch"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Unspecified;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</source>
+				<target xmi:idref="EAID_1136409F_5DFB_4f0d_8EF3_0F5BC0109493">
+					<model ea_localid="72" type="Class" name="PWC"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Unspecified;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</target>
+				<model ea_localid="41"/>
+				<properties ea_type="Association" direction="Unspecified"/>
+				<modifiers isRoot="false" isLeaf="false"/>
+				<parameterSubstitutions/>
+				<documentation/>
+				<appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+				<labels mt="sends input to"/>
+				<extendedProperties virtualInheritance="0"/>
+				<style/>
+				<xrefs/>
+				<tags/>
+			</connector>
+		</connectors>
+		<primitivetypes>
+			<packagedElement xmi:type="uml:Package" xmi:id="EAPrimitiveTypesPackage" name="EA_PrimitiveTypes_Package" visibility="public">
+				<packagedElement xmi:type="uml:Package" xmi:id="EAJavaTypesPackage" name="EA_Java_Types_Package" visibility="public">
+					<packagedElement xmi:type="uml:PrimitiveType" xmi:id="EAJava_int" name="int" visibility="public">
+						<generalization xmi:type="uml:Generalization" xmi:id="EAJava_int_General">
+							<general href="http://schema.omg.org/spec/UML/2.1/uml.xml#Integer"/>
+						</generalization>
+					</packagedElement>
+					<packagedElement xmi:type="uml:PrimitiveType" xmi:id="EAJava_boolean" name="boolean" visibility="public">
+						<generalization xmi:type="uml:Generalization" xmi:id="EAJava_boolean_General">
+							<general href="http://schema.omg.org/spec/UML/2.1/uml.xml#Boolean"/>
+						</generalization>
+					</packagedElement>
+					<packagedElement xmi:type="uml:PrimitiveType" xmi:id="EAJava_char" name="char" visibility="public">
+						<generalization xmi:type="uml:Generalization" xmi:id="EAJava_char_General">
+							<general href="http://schema.omg.org/spec/UML/2.1/uml.xml#String"/>
+						</generalization>
+					</packagedElement>
+				</packagedElement>
+			</packagedElement>
+		</primitivetypes>
+		<profiles/>
+		<diagrams>
+			<diagram xmi:id="EAID_A3363ED7_6A5F_4b18_B46D_E1A34B1298C4">
+				<model package="EAPK_F924D2EA_15E1_478c_BEFE_CD60C1B222DC" localID="12" owner="EAPK_F924D2EA_15E1_478c_BEFE_CD60C1B222DC" tpos="0"/>
+				<properties name="PWC_DomainModel" type="Logical"/>
+				<project author="pkalenda" version="1.0" created="2021-08-04 09:56:52" modified="2025-07-04 17:19:39"/>
+				<style1 value="ShowPrivate=1;ShowProtected=1;ShowPublic=1;HideRelationships=0;Locked=0;Border=1;HighlightForeign=1;PackageContents=1;SequenceNotes=0;ScalePrintImage=0;PPgs.cx=0;PPgs.cy=0;DocSize.cx=827;DocSize.cy=1169;ShowDetails=0;Orientation=P;Zoom=100;ShowTags=0;OpParams=1;VisibleAttributeDetail=0;ShowOpRetType=1;ShowIcons=1;CollabNums=0;HideProps=0;ShowReqs=0;ShowCons=0;PaperSize=9;HideParents=0;UseAlias=1;HideAtts=0;HideOps=0;HideStereo=0;HideElemStereo=0;ShowTests=0;ShowMaint=0;ConnectorNotation=UML 2.1;ExplicitNavigability=0;ShowShape=1;AllDockable=0;AdvancedElementProps=1;AdvancedFeatureProps=1;AdvancedConnectorProps=1;m_bElementClassifier=1;SPT=1;ShowNotes=0;SuppressBrackets=0;SuppConnectorLabels=0;PrintPageHeadFoot=0;ShowAsList=0;FTM=1;"/>
+				<style2 value="ExcludeRTF=0;DocAll=0;HideQuals=0;AttPkg=1;ShowTests=0;ShowMaint=0;SuppressFOC=1;MatrixActive=0;SwimlanesActive=1;KanbanActive=0;MatrixLineWidth=1;MatrixLineClr=0;MatrixLocked=0;TConnectorNotation=UML 2.1;TExplicitNavigability=0;AdvancedElementProps=1;AdvancedFeatureProps=1;AdvancedConnectorProps=1;m_bElementClassifier=1;SPT=1;MDGDgm=;MDGView=UML::Domain Modeling;STBLDgm=;ShowNotes=0;VisibleAttributeDetail=0;ShowOpRetType=1;SuppressBrackets=0;SuppConnectorLabels=0;PrintPageHeadFoot=0;ShowAsList=0;SuppressedCompartments=;FTM=1;Theme=:119;SaveTag=ED6D5E3D;"/>
+				<swimlanes value="locked=false;orientation=0;width=0;inbar=false;names=false;color=-1;bold=false;fcol=0;tcol=-1;ofCol=-1;ufCol=-1;hl=1;ufh=0;hh=0;cls=0;bw=0;hli=0;bro=0;SwimlaneFont=lfh:-10,lfw:0,lfi:0,lfu:0,lfs:0,lfface:Calibri,lfe:0,lfo:0,lfchar:1,lfop:0,lfcp:0,lfq:0,lfpf=0,lfWidth=0;"/>
+				<matrixitems value="locked=false;matrixactive=false;swimlanesactive=true;kanbanactive=false;width=1;clrLine=0;"/>
+				<extendedProperties/>
+				<persistentstyle value="DGS=On=0:CNT=8:W=120:H=40:SG=0:SGH=0:AEB=0:;AR=0;DCL=0;orientation=0;width=0;inbar=false;names=false;color=-1;bold=false;fcol=0;tcol=-1;ofCol=-1;ufCol=-1;hl=1;ufh=0;hh=0;cls=0;bw=0;hli=0;bro=0;SwimlaneFont=lfh:-10,lfw:0,lfi:0,lfu:0,lfs:0,lfface:Calibri,lfe:0,lfo:0,lfchar:1,lfop:0,lfcp:0,lfq:0,lfpf=0,lfWidth=0;;orientation=0;width=0;inbar=false;names=false;color=-1;bold=false;fcol=0;tcol=-1;ofCol=-1;ufCol=-1;hl=1;ufh=0;hh=0;cls=0;bw=0;hli=0;bro=0;SwimlaneFont=lfh:-10,lfw:0,lfi:0,lfu:0,lfs:0,lfface:Calibri,lfe:0,lfo:0,lfchar:1,lfop:0,lfcp:0,lfq:0,lfpf=0,lfWidth=0;;orientation=0;width=0;inbar=false;names=false;color=-1;bold=false;fcol=0;tcol=-1;ofCol=-1;ufCol=-1;hl=1;ufh=0;hh=0;cls=0;bw=0;hli=0;bro=0;SwimlaneFont=lfh:-10,lfw:0,lfi:0,lfu:0,lfs:0,lfface:Calibri,lfe:0,lfo:0,lfchar:1,lfop:0,lfcp:0,lfq:0,lfpf=0,lfWidth=0;;orientation=0;width=0;inbar=false;names=false;color=-1;bold=false;fcol=0;tcol=-1;ofCol=-1;ufCol=-1;hl=1;ufh=0;hh=0;cls=0;bw=0;hli=0;bro=0;SwimlaneFont=lfh:-10,lfw:0,lfi:0,lfu:0,lfs:0,lfface:Calibri,lfe:0,lfo:0,lfchar:1,lfop:0,lfcp:0,lfq:0,lfpf=0,lfWidth=0;;orientation=0;width=0;inbar=false;names=false;color=-1;bold=false;fcol=0;tcol=-1;ofCol=-1;ufCol=-1;hl=1;ufh=0;hh=0;cls=0;bw=0;hli=0;bro=0;SwimlaneFont=lfh:-10,lfw:0,lfi:0,lfu:0,lfs:0,lfface:Calibri,lfe:0,lfo:0,lfchar:1,lfop:0,lfcp:0,lfq:0,lfpf=0,lfWidth=0;;orientation=0;width=0;inbar=false;names=false;color=-1;bold=false;fcol=0;tcol=-1;ofCol=-1;ufCol=-1;hl=1;ufh=0;hh=0;cls=0;bw=0;hli=0;bro=0;SwimlaneFont=lfh:-10,lfw:0,lfi:0,lfu:0,lfs:0,lfface:Calibri,lfe:0,lfo:0,lfchar:1,lfop:0,lfcp:0,lfq:0,lfpf=0,lfWidth=0;;orientation=0;width=0;inbar=false;names=false;color=-1;bold=false;fcol=0;tcol=-1;ofCol=-1;ufCol=-1;hl=1;ufh=0;hh=0;cls=0;bw=0;hli=0;bro=0;SwimlaneFont=lfh:-10,lfw:0,lfi:0,lfu:0,lfs:0,lfface:Calibri,lfe:0,lfo:0,lfchar:1,lfop:0,lfcp:0,lfq:0,lfpf=0,lfWidth=0;;orientation=0;width=0;inbar=false;names=false;color=-1;bold=false;fcol=0;tcol=-1;ofCol=-1;ufCol=-1;hl=1;ufh=0;hh=0;cls=0;bw=0;hli=0;bro=0;SwimlaneFont=lfh:-10,lfw:0,lfi:0,lfu:0,lfs:0,lfface:Calibri,lfe:0,lfo:0,lfchar:1,lfop:0,lfcp:0,lfq:0,lfpf=0,lfWidth=0;;orientation=0;width=0;inbar=false;names=false;color=-1;bold=false;fcol=0;tcol=-1;ofCol=-1;ufCol=-1;hl=1;ufh=0;hh=0;cls=0;bw=0;hli=0;bro=0;SwimlaneFont=lfh:-10,lfw:0,lfi:0,lfu:0,lfs:0,lfface:Calibri,lfe:0,lfo:0,lfchar:1,lfop:0,lfcp:0,lfq:0,lfpf=0,lfWidth=0;;orientation=0;width=0;inbar=false;names=false;color=-1;bold=false;fcol=0;tcol=-1;ofCol=-1;ufCol=-1;hl=1;ufh=0;hh=0;cls=0;bw=0;hli=0;bro=0;SwimlaneFont=lfh:-10,lfw:0,lfi:0,lfu:0,lfs:0,lfface:Calibri,lfe:0,lfo:0,lfchar:1,lfop:0,lfcp:0,lfq:0,lfpf=0,lfWidth=0;;orientation=0;width=0;inbar=false;names=false;color=-1;bold=false;fcol=0;tcol=-1;ofCol=-1;ufCol=-1;hl=1;ufh=0;hh=0;cls=0;bw=0;hli=0;bro=0;SwimlaneFont=lfh:-10,lfw:0,lfi:0,lfu:0,lfs:0,lfface:Calibri,lfe:0,lfo:0,lfchar:1,lfop:0,lfcp:0,lfq:0,lfpf=0,lfWidth=0;;orientation=0;width=0;inbar=false;names=false;color=-1;bold=false;fcol=0;tcol=-1;ofCol=-1;ufCol=-1;hl=1;ufh=0;hh=0;cls=0;bw=0;hli=0;bro=0;SwimlaneFont=lfh:-10,lfw:0,lfi:0,lfu:0,lfs:0,lfface:Calibri,lfe:0,lfo:0,lfchar:1,lfop:0,lfcp:0,lfq:0,lfpf=0,lfWidth=0;;orientation=0;width=0;inbar=false;names=false;color=-1;bold=false;fcol=0;tcol=-1;ofCol=-1;ufCol=-1;hl=1;ufh=0;hh=0;cls=0;bw=0;hli=0;bro=0;SwimlaneFont=lfh:-10,lfw:0,lfi:0,lfu:0,lfs:0,lfface:Calibri,lfe:0,lfo:0,lfchar:1,lfop:0,lfcp:0,lfq:0,lfpf=0,lfWidth=0;;orientation=0;width=0;inbar=false;names=false;color=-1;bold=false;fcol=0;tcol=-1;ofCol=-1;ufCol=-1;hl=1;ufh=0;hh=0;cls=0;bw=0;hli=0;bro=0;SwimlaneFont=lfh:-10,lfw:0,lfi:0,lfu:0,lfs:0,lfface:Calibri,lfe:0,lfo:0,lfchar:1,lfop:0,lfcp:0,lfq:0,lfpf=0,lfWidth=0;;orientation=0;width=0;inbar=false;names=false;color=-1;bold=false;fcol=0;tcol=-1;ofCol=-1;ufCol=-1;hl=1;ufh=0;hh=0;cls=0;bw=0;hli=0;bro=0;SwimlaneFont=lfh:-10,lfw:0,lfi:0,lfu:0,lfs:0,lfface:Calibri,lfe:0,lfo:0,lfchar:1,lfop:0,lfcp:0,lfq:0,lfpf=0,lfWidth=0;;orientation=0;width=0;inbar=false;names=false;color=-1;bold=false;fcol=0;tcol=-1;ofCol=-1;ufCol=-1;hl=1;ufh=0;hh=0;cls=0;bw=0;hli=0;bro=0;SwimlaneFont=lfh:-10,lfw:0,lfi:0,lfu:0,lfs:0,lfface:Calibri,lfe:0,lfo:0,lfchar:1,lfop:0,lfcp:0,lfq:0,lfpf=0,lfWidth=0;;orientation=0;width=0;inbar=false;names=false;color=-1;bold=false;fcol=0;tcol=-1;ofCol=-1;ufCol=-1;hl=1;ufh=0;hh=0;cls=0;bw=0;hli=0;bro=0;SwimlaneFont=lfh:-10,lfw:0,lfi:0,lfu:0,lfs:0,lfface:Calibri,lfe:0,lfo:0,lfchar:1,lfop:0,lfcp:0,lfq:0,lfpf=0,lfWidth=0;;orientation=0;width=0;inbar=false;names=false;color=-1;bold=false;fcol=0;tcol=-1;ofCol=-1;ufCol=-1;hl=1;ufh=0;hh=0;cls=0;bw=0;hli=0;bro=0;SwimlaneFont=lfh:-10,lfw:0,lfi:0,lfu:0,lfs:0,lfface:Calibri,lfe:0,lfo:0,lfchar:1,lfop:0,lfcp:0,lfq:0,lfpf=0,lfWidth=0;;orientation=0;width=0;inbar=false;names=false;color=-1;bold=false;fcol=0;tcol=-1;ofCol=-1;ufCol=-1;hl=1;ufh=0;hh=0;cls=0;bw=0;hli=0;bro=0;SwimlaneFont=lfh:-10,lfw:0,lfi:0,lfu:0,lfs:0,lfface:Calibri,lfe:0,lfo:0,lfchar:1,lfop:0,lfcp:0,lfq:0,lfpf=0,lfWidth=0;;orientation=0;width=0;inbar=false;names=false;color=-1;bold=false;fcol=0;tcol=-1;ofCol=-1;ufCol=-1;hl=1;ufh=0;hh=0;cls=0;bw=0;hli=0;bro=0;SwimlaneFont=lfh:-10,lfw:0,lfi:0,lfu:0,lfs:0,lfface:Calibri,lfe:0,lfo:0,lfchar:1,lfop:0,lfcp:0,lfq:0,lfpf=0,lfWidth=0;;orientation=0;width=0;inbar=false;names=false;color=-1;bold=false;fcol=0;tcol=-1;ofCol=-1;ufCol=-1;hl=1;ufh=0;hh=0;cls=0;bw=0;hli=0;bro=0;SwimlaneFont=lfh:-10,lfw:0,lfi:0,lfu:0,lfs:0,lfface:Calibri,lfe:0,lfo:0,lfchar:1,lfop:0,lfcp:0,lfq:0,lfpf=0,lfWidth=0;;orientation=0;width=0;inbar=false;names=false;color=-1;bold=false;fcol=0;tcol=-1;ofCol=-1;ufCol=-1;hl=1;ufh=0;hh=0;cls=0;bw=0;hli=0;bro=0;SwimlaneFont=lfh:-10,lfw:0,lfi:0,lfu:0,lfs:0,lfface:Calibri,lfe:0,lfo:0,lfchar:1,lfop:0,lfcp:0,lfq:0,lfpf=0,lfWidth=0;;Swimlanes=locked=false;orientation=0;width=0;inbar=false;names=false;color=-1;bold=false;fcol=0;tcol=-1;ofCol=-1;ufCol=-1;hl=1;ufh=0;hh=0;cls=0;bw=0;hli=0;bro=0;SwimlaneFont=lfh:-10,lfw:0,lfi:0,lfu:0,lfs:0,lfface:Calibri,lfe:0,lfo:0,lfchar:1,lfop:0,lfcp:0,lfq:0,lfpf=0,lfWidth=0;;"/>
+				<xrefs/>
+				<elements>
+					<element geometry="Left=287;Top=184;Right=377;Bottom=219;" subject="EAID_2A33763C_DE84_4b49_A5F2_7C3449CF8C27" seqno="1" style="DUID=782D6750;"/>
+					<element geometry="Left=211;Top=269;Right=301;Bottom=297;" subject="EAID_A2A69E46_249E_4ac8_8C99_08BE13E57FE1" seqno="2" style="DUID=633D4C5C;"/>
+					<element geometry="Left=342;Top=88;Right=432;Bottom=128;" subject="EAID_AF2B79EB_E7D1_4907_ADD6_6E7D0DA05238" seqno="3" style="DUID=784CAD85;"/>
+					<element geometry="Left=62;Top=190;Right=152;Bottom=260;" subject="EAID_5D55FA94_67FE_4397_B58D_A518B40620AB" seqno="4" style="DUID=042AF6B9;"/>
+					<element geometry="Left=394;Top=171;Right=493;Bottom=233;" subject="EAID_23A6DBF5_C595_4d11_9C3B_A0ED6B6DDEC4" seqno="5" style="DUID=E244F03A;"/>
+					<element geometry="Left=62;Top=453;Right=152;Bottom=523;" subject="EAID_2342C2DA_FEBF_408b_8224_EE762EADEB79" seqno="6" style="DUID=0549976B;"/>
+					<element geometry="Left=128;Top=325;Right=218;Bottom=395;" subject="EAID_12B5A8D3_47AC_4ca6_90F2_90229C74D63C" seqno="7" style="DUID=3996234C;"/>
+					<element geometry="Left=279;Top=338;Right=443;Bottom=383;" subject="EAID_1136409F_5DFB_4f0d_8EF3_0F5BC0109493" seqno="8" style="DUID=5A21C62C;"/>
+					<element geometry="Left=13;Top=325;Right=103;Bottom=395;" subject="EAID_01EECE35_2F36_4b19_8CB2_E0C064310DD7" seqno="9" style="DUID=A91E8CD5;"/>
+					<element geometry="SX=74;SY=-4;EX=-43;EY=-4;EDGE=1;$LLB=;LLT=;LMT=CX=105:CY=14:OX=0:OY=23:HDN=0:BLD=0:ITA=0:UND=0:CLR=-1:ALN=1:DIR=1:ROT=0;LMB=;LRT=;LRB=;IRHS=;ILHS=;Path=;" subject="EAID_85029523_1676_4608_AF19_BB27BBE4ECA8" style="Mode=3;EOID=E244F03A;SOID=5A21C62C;Color=-1;LWidth=0;TREE=OS;Hidden=0;"/>
+					<element geometry="SX=-73;SY=21;EX=32;EY=-12;EDGE=1;$LLB=CX=6:CY=14:OX=9:OY=5:HDN=0:BLD=0:ITA=0:UND=0:CLR=-1:ALN=1:DIR=0:ROT=0;LLT=;LMT=;LMB=;LRT=;LRB=CX=6:CY=14:OX=-6:OY=1:HDN=0:BLD=0:ITA=0:UND=0:CLR=-1:ALN=1:DIR=0:ROT=0;IRHS=;ILHS=;Path=;" subject="EAID_A57924A1_8144_429c_8E9E_38627265E29E" style="Mode=3;EOID=633D4C5C;SOID=5A21C62C;Color=-1;LWidth=0;Hidden=0;"/>
+					<element geometry="SX=-15;SY=18;EX=14;EY=-3;EDGE=1;$LLB=;LLT=;LMT=CX=105:CY=14:OX=0:OY=-14:HDN=0:BLD=0:ITA=0:UND=0:CLR=-1:ALN=1:DIR=1:ROT=0;LMB=;LRT=;LRB=;IRHS=;ILHS=;Path=;" subject="EAID_716B2537_D05A_4e23_B914_1D7847400AB4" style="Mode=3;EOID=782D6750;SOID=5A21C62C;Color=-1;LWidth=0;Hidden=0;"/>
+					<element geometry="SX=0;SY=18;EX=-10;EY=0;EDGE=2;$LLB=;LLT=;LMT=CX=56:CY=14:OX=-65:OY=67:HDN=0:BLD=0:ITA=0:UND=0:CLR=-1:ALN=1:DIR=1:ROT=0;LMB=;LRT=;LRB=;IRHS=;ILHS=;Path=351:-470$;" subject="EAID_1DDB768B_AF5F_4899_AE64_FA22427EBF7A" style="Mode=3;EOID=5A21C62C;SOID=0549976B;Color=-1;LWidth=0;TREE=OS;Hidden=0;"/>
+					<element geometry="SX=-15;SY=0;EX=0;EY=0;EDGE=1;$LLB=CX=6:CY=14:OX=-16:OY=-6:HDN=0:BLD=0:ITA=0:UND=0:CLR=-1:ALN=1:DIR=0:ROT=0;LLT=;LMT=;LMB=;LRT=;LRB=;IRHS=;ILHS=;Path=92:-445$58:-445$;" subject="EAID_A4E1993E_F519_4b00_87EB_083A7E116EB7" style="Mode=3;EOID=A91E8CD5;SOID=0549976B;Color=-1;LWidth=0;TREE=V;Hidden=0;"/>
+					<element geometry="SX=13;SY=-2;EX=0;EY=0;EDGE=1;$LLB=CX=6:CY=14:OX=3:OY=-8:HDN=0:BLD=0:ITA=0:UND=0:CLR=-1:ALN=1:DIR=0:ROT=0;LLT=;LMT=;LMB=;LRT=;LRB=;IRHS=;ILHS=;Path=115:-445$173:-445$;" subject="EAID_2BA72E63_6DDC_4330_9FC7_EA5B20B0D91F" style="Mode=3;EOID=3996234C;SOID=0549976B;Color=-1;LWidth=0;TREE=V;Hidden=0;"/>
+					<element geometry="SX=-37;SY=-2;EX=20;EY=-2;EDGE=1;$LLB=;LLT=;LMT=;LMB=;LRT=;LRB=;IRHS=;ILHS=;Path=;" subject="EAID_E54B8207_4370_4456_8EF2_0B468B4FC21B" style="Mode=3;EOID=784CAD85;SOID=E244F03A;Color=-1;LWidth=0;TREE=OS;Hidden=0;"/>
+					<element geometry="SX=2;SY=0;EX=10;EY=0;EDGE=1;$LLB=;LLT=;LMT=;LMB=;LRT=;LRB=;IRHS=;ILHS=;Path=445:-55$117:-55$;" subject="EAID_6DAFE882_A52B_45ff_B036_FB2ABF4065D3" style="Mode=3;EOID=042AF6B9;SOID=E244F03A;Color=-1;LWidth=0;TREE=OS;Hidden=0;"/>
+					<element geometry="SX=44;SY=17;EX=-44;EY=-7;EDGE=2;$LLB=CX=6:CY=14:OX=0:OY=0:HDN=0:BLD=0:ITA=0:UND=0:CLR=-1:ALN=1:DIR=0:ROT=0;LLT=;LMT=;LMB=;LRT=;LRB=CX=17:CY=14:OX=0:OY=0:HDN=0:BLD=0:ITA=0:UND=0:CLR=-1:ALN=1:DIR=0:ROT=0;IRHS=;ILHS=;Path=;" subject="EAID_0E5BF317_3915_4844_8E67_2FE201F87470" style="Mode=3;EOID=782D6750;SOID=042AF6B9;Color=-1;LWidth=0;Hidden=0;"/>
+					<element geometry="SX=0;SY=0;EX=0;EY=0;EDGE=1;$LLB=;LLT=;LMT=;LMB=;LRT=;LRB=;IRHS=;ILHS=;Path=;" subject="EAID_7EE6EB76_0AEE_46eb_A3F2_FBDE814D57DB" style="Mode=3;EOID=042AF6B9;SOID=A91E8CD5;Color=-1;LWidth=0;TREE=OS;Hidden=0;"/>
+					<element geometry="SX=-37;SY=1;EX=32;EY=1;EDGE=1;$LLB=;LLT=;LMT=;LMB=;LRT=;LRB=;IRHS=;ILHS=;Path=;" subject="EAID_8B6EE833_DA9E_41dc_911E_7B185F3030EF" style="Mode=3;EOID=042AF6B9;SOID=3996234C;Color=-1;LWidth=0;TREE=OS;Hidden=0;"/>
+					<element geometry="SX=32;SY=5;EX=-23;EY=-7;EDGE=1;$LLB=;LLT=;LMT=;LMB=;LRT=;LRB=;IRHS=;ILHS=;Path=;" subject="EAID_88762C44_7D6F_4739_9865_8EA71FFF8678" style="Mode=3;EOID=784CAD85;SOID=782D6750;Color=-1;LWidth=0;TREE=OR;Hidden=0;"/>
+				</elements>
+			</diagram>
+		</diagrams>
+	</xmi:Extension>
+</xmi:XMI>

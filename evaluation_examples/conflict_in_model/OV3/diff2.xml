@@ -1,0 +1,169 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml-stylesheet type='text/xsl' href='ChangeReport.xsl'?>
+<report xmlns="http://www.lieberlieber.com" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.lieberlieber.com ChangeReport.xsd" version="1.4" creatorName="LemonTree.Backend.Implementation" creatorVersion="4.1.0.0" date="2025-07-04T19:10:17">
+  <fileDetailsA title="uml.qea" isInVcs="false" name="uml.qea" size="2,44 MB" path="Data Source='Z:\EA\paper_examples\in_model\c\uml.qea';DateTimeKind=Utc;PRAGMA page_size=32768;" commitRevision="" commitAuthor="" dateModified="2025-07-04T17:19:00" />
+  <fileDetailsB title="uml_v2.qea" isInVcs="false" name="uml_v2.qea" size="2,44 MB" path="Data Source='Z:\EA\paper_examples\in_model\c\uml_v2.qea';DateTimeKind=Utc;PRAGMA page_size=32768;" commitRevision="" commitAuthor="" dateModified="2025-07-04T17:39:00" />
+  <changes>
+    <package name="PWC_DomainModel" qualifiedName="Model.Power_Window_Controller.PWC_DomainModel" guid="{F924D2EA-15E1-478c-BEFE-CD60C1B222DC}">
+      <classifier umlType="Class" name="ElectricMotor" qualifiedName="Model.Power_Window_Controller.PWC_DomainModel.ElectricMotor" guid="{23A6DBF5-C595-4d11-9C3B-A0ED6B6DDEC4}">
+        <element name="ElectricMotor" pathToClassifier="" qualifiedName="Model.Power_Window_Controller.PWC_DomainModel.ElectricMotor" ltName="ElectricMotor" ltQualifiedName="Model.Power_Window_Controller.PWC_DomainModel.ElectricMotor" qualifiedNameOld="Model.Power_Window_Controller.PWC_DomainModel.ElectricMotor" guid="{23A6DBF5-C595-4d11-9C3B-A0ED6B6DDEC4}" umlType="Class" eaUmlType="Class" diffState="SubElementModified" />
+        <element name="type" pathToClassifier="ElectricMotor" qualifiedName="Model.Power_Window_Controller.PWC_DomainModel.ElectricMotor.type" ltName="type:MotorType" ltQualifiedName="Model.Power_Window_Controller.PWC_DomainModel.ElectricMotor.type:MotorType" qualifiedNameOld="Model.Power_Window_Controller.PWC_DomainModel.ElectricMotor.type" guid="{E27D3922-101D-4a84-968E-0899138E8BEB}" umlType="Property" eaUmlType="Attribute" diffState="Modified">
+          <changedProperties>
+            <property name="EA Specifics 1.0::TypeString" namespace="" oldValue="boolean" newValue="" diffState="Removed" />
+            <property name="Type" namespace="" oldValue="" newValue="MotorType{7964DCD7-1D2B-47dc-AB4B-CBA68586599C}:Enumeration" diffState="New" />
+          </changedProperties>
+        </element>
+      </classifier>
+      <classifier umlType="Enumeration" name="MotorType" qualifiedName="Model.Power_Window_Controller.PWC_DomainModel.MotorType" guid="{7964DCD7-1D2B-47dc-AB4B-CBA68586599C}">
+        <element name="MotorType" pathToClassifier="" qualifiedName="Model.Power_Window_Controller.PWC_DomainModel.MotorType" ltName="MotorType" ltQualifiedName="Model.Power_Window_Controller.PWC_DomainModel.MotorType" qualifiedNameOld="" guid="{7964DCD7-1D2B-47dc-AB4B-CBA68586599C}" umlType="Enumeration" eaUmlType="Enumeration" diffState="New">
+          <changedProperties>
+            <property name="Alias" namespace="MyUmlExt" oldValue="" newValue="" diffState="New" />
+            <property name="CompositeDiagram" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="Documentation" namespace="MyUml" oldValue="" newValue="" diffState="New" />
+            <property name="EA Specifics 1.0::Author" namespace="" oldValue="" newValue="unkwn" diffState="New" />
+            <property name="EA Specifics 1.0::Backcolor" namespace="" oldValue="" newValue="-1" diffState="New" />
+            <property name="EA Specifics 1.0::BorderStyle" namespace="" oldValue="" newValue="0" diffState="New" />
+            <property name="EA Specifics 1.0::BorderWidth" namespace="" oldValue="" newValue="-1" diffState="New" />
+            <property name="EA Specifics 1.0::Bordercolor" namespace="" oldValue="" newValue="-1" diffState="New" />
+            <property name="EA Specifics 1.0::Complexity" namespace="" oldValue="" newValue="1" diffState="New" />
+            <property name="EA Specifics 1.0::EventFlags" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="EA Specifics 1.0::Fontcolor" namespace="" oldValue="" newValue="-1" diffState="New" />
+            <property name="EA Specifics 1.0::Language" namespace="" oldValue="" newValue="Java" diffState="New" />
+            <property name="EA Specifics 1.0::Phase" namespace="" oldValue="" newValue="1.0" diffState="New" />
+            <property name="EA Specifics 1.0::Pos" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="EA Specifics 1.0::Status" namespace="" oldValue="" newValue="Proposed" diffState="New" />
+            <property name="EA Specifics 1.0::Style" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="EA Specifics 1.0::StyleEx" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="EA Specifics 1.0::Version" namespace="" oldValue="" newValue="1.0" diffState="New" />
+            <property name="HasCompositeDiagram" namespace="MyUmlExt" oldValue="" newValue="false" diffState="New" />
+            <property name="IsAbstract" namespace="MyUml" oldValue="" newValue="false" diffState="New" />
+            <property name="IsFinalSpecialization" namespace="MyUml" oldValue="" newValue="false" diffState="New" />
+            <property name="IsLeaf" namespace="MyUml" oldValue="" newValue="false" diffState="New" />
+            <property name="Name" namespace="MyUml" oldValue="" newValue="MotorType" diffState="New" />
+            <property name="Stereotype" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="Stereotypes" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="TemplateBindings" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="TemplateSignature" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="UmlType" namespace="" oldValue="" newValue="Enumeration" diffState="New" />
+            <property name="Visibility" namespace="MyUml" oldValue="" newValue="Public" diffState="New" />
+          </changedProperties>
+        </element>
+        <element name="AC" pathToClassifier="MotorType" qualifiedName="Model.Power_Window_Controller.PWC_DomainModel.MotorType.AC" ltName="AC" ltQualifiedName="Model.Power_Window_Controller.PWC_DomainModel.MotorType.AC" qualifiedNameOld="" guid="{72F05B31-EFF3-478c-9271-101A2D56F09E}" umlType="EnumerationLiteral" eaUmlType="Attribute" diffState="New">
+          <changedProperties>
+            <property name="Alias" namespace="MyUmlExt" oldValue="" newValue="" diffState="New" />
+            <property name="Classifier" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="Classifiers" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="DeployedElements" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="Deployments" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="Documentation" namespace="MyUml" oldValue="" newValue="" diffState="New" />
+            <property name="EA Specifics 1.0::Length" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="EA Specifics 1.0::LowerBound" namespace="" oldValue="" newValue="1" diffState="New" />
+            <property name="EA Specifics 1.0::Pos" namespace="" oldValue="" newValue="0" diffState="New" />
+            <property name="EA Specifics 1.0::Precision" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="EA Specifics 1.0::Scale" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="EA Specifics 1.0::StereotypeString" namespace="" oldValue="" newValue="enum" diffState="New" />
+            <property name="EA Specifics 1.0::StyleEx" namespace="" oldValue="" newValue="IsLiteral=1;volatile=0;" diffState="New" />
+            <property name="EA Specifics 1.0::UpperBound" namespace="" oldValue="" newValue="1" diffState="New" />
+            <property name="Enumeration" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="IsLeaf" namespace="MyUml" oldValue="" newValue="false" diffState="New" />
+            <property name="Name" namespace="MyUml" oldValue="" newValue="AC" diffState="New" />
+            <property name="Slots" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="Specification" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="Stereotype" namespace="" oldValue="" newValue="enum{enum+enumerationliteral}:Stereotype" diffState="New" />
+            <property name="Stereotypes" namespace="" oldValue="" newValue="enum{enum+enumerationliteral}:Stereotype" diffState="New" />
+            <property name="UmlType" namespace="" oldValue="" newValue="EnumerationLiteral" diffState="New" />
+            <property name="Visibility" namespace="MyUml" oldValue="" newValue="Public" diffState="New" />
+          </changedProperties>
+        </element>
+        <element name="DC" pathToClassifier="MotorType" qualifiedName="Model.Power_Window_Controller.PWC_DomainModel.MotorType.DC" ltName="DC" ltQualifiedName="Model.Power_Window_Controller.PWC_DomainModel.MotorType.DC" qualifiedNameOld="" guid="{540CB5B5-E79F-4243-BBED-14C504FB9E75}" umlType="EnumerationLiteral" eaUmlType="Attribute" diffState="New">
+          <changedProperties>
+            <property name="Alias" namespace="MyUmlExt" oldValue="" newValue="" diffState="New" />
+            <property name="Classifier" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="Classifiers" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="DeployedElements" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="Deployments" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="Documentation" namespace="MyUml" oldValue="" newValue="" diffState="New" />
+            <property name="EA Specifics 1.0::Length" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="EA Specifics 1.0::LowerBound" namespace="" oldValue="" newValue="1" diffState="New" />
+            <property name="EA Specifics 1.0::Pos" namespace="" oldValue="" newValue="1" diffState="New" />
+            <property name="EA Specifics 1.0::Precision" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="EA Specifics 1.0::Scale" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="EA Specifics 1.0::StereotypeString" namespace="" oldValue="" newValue="enum" diffState="New" />
+            <property name="EA Specifics 1.0::StyleEx" namespace="" oldValue="" newValue="IsLiteral=1;volatile=0;" diffState="New" />
+            <property name="EA Specifics 1.0::UpperBound" namespace="" oldValue="" newValue="1" diffState="New" />
+            <property name="Enumeration" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="IsLeaf" namespace="MyUml" oldValue="" newValue="false" diffState="New" />
+            <property name="Name" namespace="MyUml" oldValue="" newValue="DC" diffState="New" />
+            <property name="Slots" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="Specification" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="Stereotype" namespace="" oldValue="" newValue="enum{enum+enumerationliteral}:Stereotype" diffState="New" />
+            <property name="Stereotypes" namespace="" oldValue="" newValue="enum{enum+enumerationliteral}:Stereotype" diffState="New" />
+            <property name="UmlType" namespace="" oldValue="" newValue="EnumerationLiteral" diffState="New" />
+            <property name="Visibility" namespace="MyUml" oldValue="" newValue="Public" diffState="New" />
+          </changedProperties>
+        </element>
+      </classifier>
+      <diagram diagramType="Logical" name="PWC_DomainModel" qualifiedName="Model.Power_Window_Controller.PWC_DomainModel.PWC_DomainModel" guid="{A3363ED7-6A5F-4b18-B46D-E1A34B1298C4}">
+        <element name="PWC_DomainModel" pathToClassifier="" qualifiedName="Model.Power_Window_Controller.PWC_DomainModel.PWC_DomainModel" ltName="PWC_DomainModel:LogicalDiagram" ltQualifiedName="Model.Power_Window_Controller.PWC_DomainModel.PWC_DomainModel:LogicalDiagram" qualifiedNameOld="Model.Power_Window_Controller.PWC_DomainModel.PWC_DomainModel" guid="{A3363ED7-6A5F-4b18-B46D-E1A34B1298C4}" umlType="ea_Diagram" eaUmlType="Diagram" diffState="SubElementModified">
+          <changedProperties>
+            <property name="GraphNodes" namespace="" oldValue="{10e49193-aea4-9736-d897-5f0bff70243a}:ea_DiagramObject, {16a584e5-a449-e964-0fc9-f1f851eb2c83}:ea_DiagramObject, {22243e5e-4ac2-c17a-c89b-a9cd412da466}:ea_DiagramObject, {41c7ef16-5c40-1792-8557-0f3f72fb177d}:ea_DiagramObject, {65adeacc-6f27-d9b9-da47-564001f3cd5b}:ea_DiagramObject, {7cb069a6-cc9f-b961-9cd9-5906d433ea7c}:ea_DiagramObject, {993b5fad-0ea7-cc89-3dc2-35cea02e9f2f}:ea_DiagramObject, {9a87abbc-ea25-4421-f521-7d1c69325cb4}:ea_DiagramObject, {9b098218-a4e6-85d1-6596-65a18277dccd}:ea_DiagramObject" newValue="{10e49193-aea4-9736-d897-5f0bff70243a}:ea_DiagramObject, {16a584e5-a449-e964-0fc9-f1f851eb2c83}:ea_DiagramObject, {22243e5e-4ac2-c17a-c89b-a9cd412da466}:ea_DiagramObject, {41c7ef16-5c40-1792-8557-0f3f72fb177d}:ea_DiagramObject, {61a776e8-7faf-53f1-ce68-6072c70c2439}:ea_DiagramObject, {65adeacc-6f27-d9b9-da47-564001f3cd5b}:ea_DiagramObject, {7cb069a6-cc9f-b961-9cd9-5906d433ea7c}:ea_DiagramObject, {993b5fad-0ea7-cc89-3dc2-35cea02e9f2f}:ea_DiagramObject, {9a87abbc-ea25-4421-f521-7d1c69325cb4}:ea_DiagramObject, {9b098218-a4e6-85d1-6596-65a18277dccd}:ea_DiagramObject" diffState="SubElementModified" />
+          </changedProperties>
+        </element>
+        <element name="" pathToClassifier="" qualifiedName="Model.Power_Window_Controller.PWC_DomainModel.PWC_DomainModel." ltName="MotorType" ltQualifiedName="MotorType" qualifiedNameOld="" guid="{61a776e8-7faf-53f1-ce68-6072c70c2439}" umlType="ea_DiagramObject" eaUmlType="DiagramObject" diffState="New">
+          <changedProperties>
+            <property name="Alias" namespace="MyUmlExt" oldValue="" newValue="" diffState="New" />
+            <property name="RectBottom" namespace="MyUml" oldValue="" newValue="-253" diffState="New" />
+            <property name="Documentation" namespace="MyUml" oldValue="" newValue="" diffState="New" />
+            <property name="EA Specifics 1.0::ObjectStyle::DUID" namespace="" oldValue="" newValue="8C430836" diffState="New" />
+            <property name="Hyperlink" namespace="MyUmlExt" oldValue="" newValue="" diffState="New" />
+            <property name="HyperlinkedElement" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="Image" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="IsLeaf" namespace="MyUml" oldValue="" newValue="false" diffState="New" />
+            <property name="RectLeft" namespace="MyUml" oldValue="" newValue="535" diffState="New" />
+            <property name="Name" namespace="MyUml" oldValue="" newValue="" diffState="New" />
+            <property name="RectRight" namespace="MyUml" oldValue="" newValue="625" diffState="New" />
+            <property name="Stereotype" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="Stereotypes" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="RectTop" namespace="MyUml" oldValue="" newValue="-171" diffState="New" />
+            <property name="UmlType" namespace="" oldValue="" newValue="ea_DiagramObject" diffState="New" />
+            <property name="Visibility" namespace="MyUml" oldValue="" newValue="Public" diffState="New" />
+            <property name="ZOrder" namespace="MyUml" oldValue="" newValue="1" diffState="New" />
+          </changedProperties>
+          <represents umlType="Enumeration" qualifiedName="Model.Power_Window_Controller.PWC_DomainModel.MotorType" guid="{7964DCD7-1D2B-47dc-AB4B-CBA68586599C}" />
+        </element>
+      </diagram>
+    </package>
+    <package name="ReferenceData" qualifiedName="ReferenceData" guid="{1C7F10E3-7B3B-44F5-8954-A99BA9CFD3BA}">
+      <classifier umlType="Stereotype" name="enum" qualifiedName="enum" guid="{enum+enumerationliteral}">
+        <element name="enum" pathToClassifier="" qualifiedName="enum" ltName="enum" ltQualifiedName="enum" qualifiedNameOld="" guid="{enum+enumerationliteral}" umlType="Stereotype" eaUmlType="Stereotype" diffState="New">
+          <changedProperties>
+            <property name="Alias" namespace="MyUmlExt" oldValue="" newValue="" diffState="New" />
+            <property name="AppliesTo" namespace="MyUmlExt" oldValue="" newValue="EnumerationLiteral" diffState="New" />
+            <property name="ClassifierBehavior" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="CompositeDiagram" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="Documentation" namespace="MyUml" oldValue="" newValue="enum" diffState="New" />
+            <property name="EA Specifics 1.0::t_stereotypes::MFEnabled" namespace="" oldValue="" newValue="0" diffState="New" />
+            <property name="EA Specifics 1.0::t_stereotypes::MFPath" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="EA Specifics 1.0::t_stereotypes::Metafile" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="EA Specifics 1.0::t_stereotypes::OrigName" namespace="" oldValue="" newValue="enum" diffState="New" />
+            <property name="EA Specifics 1.0::t_stereotypes::Style" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="EA Specifics 1.0::t_stereotypes::VisualType" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="HasCompositeDiagram" namespace="MyUmlExt" oldValue="" newValue="false" diffState="New" />
+            <property name="IsAbstract" namespace="MyUml" oldValue="" newValue="" diffState="New" />
+            <property name="IsActive" namespace="MyUml" oldValue="" newValue="" diffState="New" />
+            <property name="IsFinalSpecialization" namespace="MyUml" oldValue="" newValue="false" diffState="New" />
+            <property name="IsLeaf" namespace="MyUml" oldValue="" newValue="false" diffState="New" />
+            <property name="Name" namespace="MyUml" oldValue="" newValue="enum" diffState="New" />
+            <property name="Profile" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="Stereotype" namespace="" oldValue="" newValue="t_stereotypes{EA Specifics 1.0::t_stereotypes}:Stereotype" diffState="New" />
+            <property name="Stereotypes" namespace="" oldValue="" newValue="t_stereotypes{EA Specifics 1.0::t_stereotypes}:Stereotype" diffState="New" />
+            <property name="TemplateBindings" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="TemplateSignature" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="UmlType" namespace="" oldValue="" newValue="Stereotype" diffState="New" />
+            <property name="Visibility" namespace="MyUml" oldValue="" newValue="Public" diffState="New" />
+          </changedProperties>
+        </element>
+      </classifier>
+    </package>
+  </changes>
+</report>

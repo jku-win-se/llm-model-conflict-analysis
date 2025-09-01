@@ -1,0 +1,58 @@
+{
+    "changes": {
+        "diff_a": "Addition of a new class 'ProxyConnector' and its associations, modification of the 'PWC' class, and removal of the 'specification' property from 'PWC'.",
+        "diff_b": "Removal of the association between 'PWC' and 'Vendor', addition of a new association between 'PWC' and 'Specification', and modifications to the 'Vendor' class."
+    },
+    "conflicts": [
+        {
+            "classification": {
+                "conflict_group": "Overlapping Change",
+                "conflict_origin": "Language",
+                "conflict_concern": "Contradicting"
+            },
+            "description": "The association between 'PWC' and 'Vendor' is modified in diff_a but removed in diff_b.",
+            "conflicting_elements_ids": [
+                "{A57924A1-8144-429c-8E9E-38627265E29E}"
+            ],
+            "resolution_options": [
+                {
+                    "action": "Keep changes from diff_a",
+                    "rationale": "Preserves the association as modified in diff_a."
+                },
+                {
+                    "action": "Keep changes from diff_b",
+                    "rationale": "Removes the association as intended in diff_b."
+                },
+                {
+                    "action": "Consult with contributors",
+                    "rationale": "Ensures the decision aligns with the contributors' intent."
+                }
+            ]
+        },
+        {
+            "classification": {
+                "conflict_group": "Overlapping Change",
+                "conflict_origin": "Domain",
+                "conflict_concern": "Contradicting"
+            },
+            "description": "The 'specification' property of 'PWC' is removed in both diffs but with different associated changes.",
+            "conflicting_elements_ids": [
+                "{5DA19728-D942-48fe-B8A9-768653449672}"
+            ],
+            "resolution_options": [
+                {
+                    "action": "Keep changes from diff_a",
+                    "rationale": "Aligns with the modifications in diff_a."
+                },
+                {
+                    "action": "Keep changes from diff_b",
+                    "rationale": "Aligns with the modifications in diff_b."
+                },
+                {
+                    "action": "Consult with contributors",
+                    "rationale": "Ensures the decision aligns with the contributors' intent."
+                }
+            ]
+        }
+    ]
+}

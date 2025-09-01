@@ -1,0 +1,42 @@
+{
+    "changes": {
+        "diff_a": "Added a 'powerRating' property to the 'ElectricalDevice' class.",
+        "diff_b": "Added 'ampere', 'frequency', 'volts', and 'watts' properties to the 'ElectricalDevice' class."
+    },
+    "conflicts": [
+        {
+            "classification": {
+                "conflict_group": "Overlapping Change",
+                "conflict_origin": "Domain",
+                "conflict_concern": "Equivalent"
+            },
+            "description": "Both diffs introduce new properties to the 'ElectricalDevice' class, potentially overlapping in their intent to describe electrical characteristics.",
+            "conflicting_elements_ids": [
+                "{AF2B79EB-E7D1-4907-ADD6-6E7D0DA05238}",
+                "{0EF8CF9E-644A-49ad-91FE-651E0FBAA293}",
+                "{2C91066D-F7BD-405a-A102-010892637121}",
+                "{EE442D51-64F4-4598-AC92-A59868708DA4}",
+                "{FA1F1BDC-262B-4654-B309-CDF9CE5F9369}",
+                "{6CF40980-1AA6-45e0-8A1B-67A8320D9E91}"
+            ],
+            "resolution_options": [
+                {
+                    "action": "Keep changes from diff_a",
+                    "rationale": "Prioritize the 'powerRating' property as a general descriptor of electrical characteristics."
+                },
+                {
+                    "action": "Keep changes from diff_b",
+                    "rationale": "Include the more detailed properties ('ampere', 'frequency', 'volts', 'watts') for a comprehensive description."
+                },
+                {
+                    "action": "Keep changes from both diffs",
+                    "rationale": "Combine all properties to ensure no loss of information, provided they are semantically distinct."
+                },
+                {
+                    "action": "Consult with contributors",
+                    "rationale": "Engage with the contributors to clarify the intent and ensure the changes align with the model's purpose."
+                }
+            ]
+        }
+    ]
+}

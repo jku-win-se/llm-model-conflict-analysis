@@ -1,0 +1,58 @@
+{
+    "changes": {
+        "diff_a": "Removed the 'ElectricHeater' class and its associations, modified the 'ElectricMotor' class property 'type' to 'DC', and added a new property 'size' to the 'Window' class.",
+        "diff_b": "Added a new association between 'RockerSwitch' and 'Vendor', modified the 'ElectricMotor' class property 'type' to use an enumeration 'MotorType', and added a new property 'maxPower' to the 'ElectricHeater' class."
+    },
+    "conflicts": [
+        {
+            "classification": {
+                "conflict_group": "Overlapping Change",
+                "conflict_origin": "Language",
+                "conflict_concern": "Contradicting"
+            },
+            "description": "The 'ElectricHeater' class is removed in diff_a but modified in diff_b.",
+            "conflicting_elements_ids": [
+                "2A33763C-DE84-4b49-A5F2-7C3449CF8C27"
+            ],
+            "resolution_options": [
+                {
+                    "action": "Keep changes from diff_a",
+                    "rationale": "Aligns with the removal of the class as per diff_a."
+                },
+                {
+                    "action": "Keep changes from diff_b",
+                    "rationale": "Preserves the modifications and additions to the class as per diff_b."
+                },
+                {
+                    "action": "Consult with contributors",
+                    "rationale": "Ensures a consensus on the intended changes to the 'ElectricHeater' class."
+                }
+            ]
+        },
+        {
+            "classification": {
+                "conflict_group": "Overlapping Change",
+                "conflict_origin": "Language",
+                "conflict_concern": "Contradicting"
+            },
+            "description": "The 'type' property of the 'ElectricMotor' class is modified differently in both diffs.",
+            "conflicting_elements_ids": [
+                "E27D3922-101D-4a84-968E-0899138E8BEB"
+            ],
+            "resolution_options": [
+                {
+                    "action": "Keep changes from diff_a",
+                    "rationale": "Retains the modification to 'DC' as per diff_a."
+                },
+                {
+                    "action": "Keep changes from diff_b",
+                    "rationale": "Adopts the enumeration-based modification as per diff_b."
+                },
+                {
+                    "action": "Consult with contributors",
+                    "rationale": "Ensures the property modification aligns with the overall model intent."
+                }
+            ]
+        }
+    ]
+}

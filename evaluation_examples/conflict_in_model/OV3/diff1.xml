@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml-stylesheet type='text/xsl' href='ChangeReport.xsl'?>
+<report xmlns="http://www.lieberlieber.com" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.lieberlieber.com ChangeReport.xsd" version="1.4" creatorName="LemonTree.Backend.Implementation" creatorVersion="4.1.0.0" date="2025-07-04T19:10:34">
+  <fileDetailsA title="uml.qea" isInVcs="false" name="uml.qea" size="2,44 MB" path="Data Source='Z:\EA\paper_examples\in_model\c\uml.qea';DateTimeKind=Utc;PRAGMA page_size=32768;" commitRevision="" commitAuthor="" dateModified="2025-07-04T17:19:00" />
+  <fileDetailsB title="uml_v1.qea" isInVcs="false" name="uml_v1.qea" size="2,44 MB" path="Data Source='Z:\EA\paper_examples\in_model\c\uml_v1.qea';DateTimeKind=Utc;PRAGMA page_size=32768;" commitRevision="" commitAuthor="" dateModified="2025-07-04T17:38:00" />
+  <changes>
+    <package name="PWC_DomainModel" qualifiedName="Model.Power_Window_Controller.PWC_DomainModel" guid="{F924D2EA-15E1-478c-BEFE-CD60C1B222DC}">
+      <classifier umlType="Class" name="ElectricMotor" qualifiedName="Model.Power_Window_Controller.PWC_DomainModel.ElectricMotor" guid="{23A6DBF5-C595-4d11-9C3B-A0ED6B6DDEC4}">
+        <element name="ElectricMotor" pathToClassifier="" qualifiedName="Model.Power_Window_Controller.PWC_DomainModel.ElectricMotor" ltName="ElectricMotor" ltQualifiedName="Model.Power_Window_Controller.PWC_DomainModel.ElectricMotor" qualifiedNameOld="Model.Power_Window_Controller.PWC_DomainModel.ElectricMotor" guid="{23A6DBF5-C595-4d11-9C3B-A0ED6B6DDEC4}" umlType="Class" eaUmlType="Class" diffState="SubElementModified" />
+        <element name="DC" pathToClassifier="ElectricMotor" qualifiedName="Model.Power_Window_Controller.PWC_DomainModel.ElectricMotor.DC" ltName="DC:boolean" ltQualifiedName="Model.Power_Window_Controller.PWC_DomainModel.ElectricMotor.DC:boolean" qualifiedNameOld="Model.Power_Window_Controller.PWC_DomainModel.ElectricMotor.type" guid="{E27D3922-101D-4a84-968E-0899138E8BEB}" umlType="Property" eaUmlType="Attribute" diffState="Modified">
+          <changedProperties>
+            <property name="Name" namespace="MyUml" oldValue="type" newValue="DC" diffState="Modified" />
+          </changedProperties>
+        </element>
+      </classifier>
+    </package>
+  </changes>
+</report>

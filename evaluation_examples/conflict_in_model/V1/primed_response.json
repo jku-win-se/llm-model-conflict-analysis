@@ -1,0 +1,34 @@
+{
+    "changes": {
+        "diff_a": "Added a new operation 'getMaxPower' to the class 'ElectricalDevice'.",
+        "diff_b": "Introduced a new class 'WindowSensor' and established a generalization relationship with 'ElectricalDevice'."
+    },
+    "conflicts": [
+        {
+            "classification": {
+                "conflict_group": "Overlapping Change",
+                "conflict_origin": "Domain",
+                "conflict_concern": "Contradicting"
+            },
+            "description": "The addition of a new operation to 'ElectricalDevice' in diff_a might conflict with the new generalization relationship introduced in diff_b, as the operation could affect the behavior of the new subclass 'WindowSensor'.",
+            "conflicting_elements_ids": [
+                "{AF2B79EB-E7D1-4907-ADD6-6E7D0DA05238}",
+                "{96701906-3BDC-4f6d-ADF5-6D66550B24CB}"
+            ],
+            "resolution_options": [
+                {
+                    "action": "Keep changes from diff_a",
+                    "rationale": "Prioritize the operation addition to maintain the intended functionality of 'ElectricalDevice'."
+                },
+                {
+                    "action": "Keep changes from diff_b",
+                    "rationale": "Focus on the structural extension by introducing 'WindowSensor' and its relationship."
+                },
+                {
+                    "action": "Consult with contributors",
+                    "rationale": "Ensure the changes align with the overall model design and intent."
+                }
+            ]
+        }
+    ]
+}

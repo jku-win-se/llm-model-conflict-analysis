@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml-stylesheet type='text/xsl' href='ChangeReport.xsl'?>
+<report xmlns="http://www.lieberlieber.com" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.lieberlieber.com ChangeReport.xsd" version="1.4" creatorName="LemonTree.Backend.Implementation" creatorVersion="4.1.0.0" date="2025-07-04T19:29:07">
+  <fileDetailsA title="uml.qea" isInVcs="false" name="uml.qea" size="2,44 MB" path="Data Source='Z:\EA\paper_examples\in_model\g\uml.qea';DateTimeKind=Utc;PRAGMA page_size=32768;" commitRevision="" commitAuthor="" dateModified="2025-07-04T17:53:00" />
+  <fileDetailsB title="uml_v1.qea" isInVcs="false" name="uml_v1.qea" size="2,44 MB" path="Data Source='Z:\EA\paper_examples\in_model\g\uml_v1.qea';DateTimeKind=Utc;PRAGMA page_size=32768;" commitRevision="" commitAuthor="" dateModified="2025-07-04T17:58:00" />
+  <changes>
+    <package name="PWC_DomainModel" qualifiedName="Model.Power_Window_Controller.PWC_DomainModel" guid="{F924D2EA-15E1-478c-BEFE-CD60C1B222DC}">
+      <classifier umlType="Class" name="ElectricalDevice" qualifiedName="Model.Power_Window_Controller.PWC_DomainModel.ElectricalDevice" guid="{AF2B79EB-E7D1-4907-ADD6-6E7D0DA05238}">
+        <element name="ElectricalDevice" pathToClassifier="" qualifiedName="Model.Power_Window_Controller.PWC_DomainModel.ElectricalDevice" ltName="ElectricalDevice" ltQualifiedName="Model.Power_Window_Controller.PWC_DomainModel.ElectricalDevice" qualifiedNameOld="Model.Power_Window_Controller.PWC_DomainModel.ElectricalDevice" guid="{AF2B79EB-E7D1-4907-ADD6-6E7D0DA05238}" umlType="Class" eaUmlType="Class" diffState="SubElementModified" />
+        <element name="getMaxPower" pathToClassifier="ElectricalDevice" qualifiedName="Model.Power_Window_Controller.PWC_DomainModel.ElectricalDevice.getMaxPower" ltName="getMaxPower:float" ltQualifiedName="Model.Power_Window_Controller.PWC_DomainModel.ElectricalDevice.getMaxPower:float" qualifiedNameOld="" guid="{FAE7D4E5-69B6-437e-92F9-BF4578DC9D04}" umlType="Operation" eaUmlType="Method" diffState="New">
+          <changedProperties>
+            <property name="Alias" namespace="MyUmlExt" oldValue="" newValue="" diffState="New" />
+            <property name="Class" namespace="" oldValue="" newValue="ElectricalDevice{AF2B79EB-E7D1-4907-ADD6-6E7D0DA05238}:Class" diffState="New" />
+            <property name="Code" namespace="MyUmlExt" oldValue="" newValue="" diffState="New" />
+            <property name="Concurrency" namespace="MyUml" oldValue="" newValue="Sequential" diffState="New" />
+            <property name="Documentation" namespace="MyUml" oldValue="" newValue="" diffState="New" />
+            <property name="EA Specifics 1.0::IsConst" namespace="" oldValue="" newValue="false" diffState="New" />
+            <property name="EA Specifics 1.0::IsPure" namespace="" oldValue="" newValue="false" diffState="New" />
+            <property name="EA Specifics 1.0::Pos" namespace="" oldValue="" newValue="0" diffState="New" />
+            <property name="EA Specifics 1.0::ReturnArray" namespace="" oldValue="" newValue="false" diffState="New" />
+            <property name="EA Specifics 1.0::StyleEx" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="EA Specifics 1.0::TypeString" namespace="" oldValue="" newValue="float" diffState="New" />
+            <property name="Interface" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="IsAbstract" namespace="MyUml" oldValue="" newValue="false" diffState="New" />
+            <property name="IsLeaf" namespace="MyUml" oldValue="" newValue="false" diffState="New" />
+            <property name="IsQuery" namespace="MyUml" oldValue="" newValue="false" diffState="New" />
+            <property name="IsStatic" namespace="MyUml" oldValue="" newValue="false" diffState="New" />
+            <property name="Method" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="Name" namespace="MyUml" oldValue="" newValue="getMaxPower" diffState="New" />
+            <property name="RaisedExceptions" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="RedefinedOperations" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="Stereotype" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="Stereotypes" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="Type" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="UmlType" namespace="" oldValue="" newValue="Operation" diffState="New" />
+            <property name="Visibility" namespace="MyUml" oldValue="" newValue="Public" diffState="New" />
+          </changedProperties>
+        </element>
+      </classifier>
+    </package>
+  </changes>
+</report>

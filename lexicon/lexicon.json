@@ -1,0 +1,82 @@
+[
+  {
+    "conflict_type": "Overlapping Changes",
+    "conflict_concern": "Language",
+    "conflict_basis": "Contradicting",
+    "description": "Caused by concurrent delete/update or update/update operations involving the same model elements and properties.",
+    "resolution_recommendations": [
+      "Keep changes from diff_a",
+      "Keep changes from diff_b",
+      "Consult with contributors"
+    ]
+  },
+  {
+    "conflict_type": "Overlapping Changes",
+    "conflict_concern": "Language",
+    "conflict_basis": "Equivalent",
+    "description": "Caused by two modelers performing the modifications of the model with the same intent, possibly using different syntactical variants of the same concepts or equivalent modeling constructs. For instance, in a class diagram, an intermediate concept is added between two classes by using either a normal class standing on its own, or an association class is defined specifying the relation between the two classes.",
+    "resolution_recommendations": [
+      "Keep changes from diff_a",
+      "Keep changes from diff_b",
+      "Consult with contributors"
+    ]
+  },
+  {
+    "conflict_type": "Overlapping Changes",
+    "conflict_concern": "Domain",
+    "conflict_basis": "Contradicting",
+    "description": "Caused by changes that contradict the real-world semantics of the model, e.g., if the changes were merged, name and type of an attribute do not match.",
+    "resolution_recommendations": [
+      "Keep changes from diff_a",
+      "Keep changes from diff_b",
+      "Consult with contributors"
+    ]
+  },
+  {
+    "conflict_type": "Overlapping Changes",
+    "conflict_concern": "Domain",
+    "conflict_basis": "Equivalent",
+    "description": "Caused by equivalent changes that overlap in semantics, but differ in the richness and introduce ambiguous meaning in contrast to natural language, e.g., adding two attributes to a class for the first name and last name of a person, instead of a single name attribute.",
+    "resolution_recommendations": [
+      "Keep changes from diff_a",
+      "Keep changes from diff_b",
+      "Consult with contributors",
+      "Keep changes from both diffs"
+    ]
+  },
+  {
+    "conflict_type": "Violations",
+    "conflict_concern": "Language",
+    "conflict_basis": "Metamodel",
+    "description": "Caused where formal language constraints or the pre- and postconditions of operations are violated, or where the merged model contradicts the natural understanding of the modeled system, e.g., a junction vertex in a state machine with no incoming transitions left.",
+    "resolution_recommendations": [
+      "Keep changes from diff_a",
+      "Keep changes from diff_b",
+      "Consult with contributors"
+    ]
+  },
+  {
+    "conflict_type": "Violations",
+    "conflict_concern": "Language",
+    "conflict_basis": "Operation Contract",
+    "description": "Caused where changes violate the operation contract comprising the pre- and postcondition for the successful application of the operation. The application of one operation violates the contract of another operation. For example, one change involves refactoring by pulling up a common method between subclasses to the common parent class, while the other change creates a new subclass that does not include the method in question.",
+    "resolution_recommendations": [
+      "Keep changes from diff_a",
+      "Keep changes from diff_b",
+      "Keep changes from both diffs",
+      "Consult with contributors"
+    ]
+  },
+  {
+    "conflict_type": "Violations",
+    "conflict_concern": "Domain",
+    "conflict_basis": "Common Knowledge",
+    "description": "Caused where common or domain-related knowledge is violated. For example, one change restructures the hierarchy by introducing a generalized intermediate concept between the broader category and specific subtypes, while another change adds a new entity directly under the broader category, bypassing the intended intermediate relationship.",
+    "resolution_recommendations": [
+      "Keep changes from diff_a",
+      "Keep changes from diff_b",
+      "Keep changes from both diffs",
+      "Consult with contributors"
+    ]
+  }
+]

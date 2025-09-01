@@ -1,0 +1,103 @@
+{
+  "type": "json_schema",
+  "json_schema": {
+    "name": "conflict_analysis",
+    "strict": true,
+    "schema": {
+      "type": "object",
+      "properties": {
+        "changes": {
+          "type": "object",
+          "properties": {
+            "diff_a": {
+              "type": "string"
+            },
+            "diff_b": {
+              "type": "string"
+            }
+          },
+          "required": ["diff_a", "diff_b"],
+          "additionalProperties": false
+        },
+        "conflicts": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "classification": {
+                "type": "object",
+                "properties": {
+                  "conflict_group": {
+                    "type": "string",
+                    "enum": ["Overlapping Change", "Violation"]
+                  },
+                  "conflict_origin": {
+                    "type": "string",
+                    "enum": ["Language", "Domain"]
+                  },
+                  "conflict_concern": {
+                    "type": "string",
+                    "enum": [
+                      "Contradicting",
+                      "Equivalent",
+                      "Metamodel",
+                      "Operation Contract",
+                      "Common Knowledge",
+                      "User-defined knowledge"
+                    ]
+                  }
+                },
+                "required": [
+                  "conflict_group",
+                  "conflict_origin",
+                  "conflict_concern"
+                ],
+                "additionalProperties": false
+              },
+              "description": {
+                "type": "string"
+              },
+              "conflicting_elements_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "resolution_options": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "action": {
+                      "type": "string",
+                      "enum": [
+                        "Keep changes from diff_a",
+                        "Keep changes from diff_b",
+                        "Keep changes from both diffs",
+                        "Consult with contributors"
+                      ]
+                    },
+                    "rationale": {
+                      "type": "string"
+                    }
+                  },
+                  "required": ["action", "rationale"],
+                  "additionalProperties": false
+                }
+              }
+            },
+            "required": [
+              "classification",
+              "description",
+              "conflicting_elements_ids",
+              "resolution_options"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false,
+      "required": ["changes", "conflicts"]
+    }
+  }
+}

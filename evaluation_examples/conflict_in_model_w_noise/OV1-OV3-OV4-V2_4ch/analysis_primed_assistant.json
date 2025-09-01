@@ -1,0 +1,63 @@
+{
+    "changes": {
+        "diff_a": "Changes in diff_a include modifications to generalizations, additions of new elements, and removal of associations.",
+        "diff_b": "Changes in diff_b include the addition of new elements, modifications to properties, and the introduction of new enumerations."
+    },
+    "conflicts": [
+        {
+            "classification": {
+                "conflict_group": "Overlapping Change",
+                "conflict_origin": "Language",
+                "conflict_concern": "Contradicting"
+            },
+            "description": "The generalization of 'DriverWindow' was modified in diff_a to point to 'OperableWindow', while diff_b introduces a new generalization for 'Sunroof' pointing to 'Window'.",
+            "conflicting_elements_ids": [
+                "{7EE6EB76-0AEE-46eb-A3F2-FBDE814D57DB}",
+                "{44784E9D-2EBA-41ab-BFF8-C131B94F13DA}"
+            ],
+            "resolution_options": [
+                {
+                    "action": "Keep changes from diff_a",
+                    "rationale": "Preserve the modifications made in diff_a for consistency with its changes."
+                },
+                {
+                    "action": "Keep changes from diff_b",
+                    "rationale": "Adopt the new generalization introduced in diff_b for its intended structure."
+                },
+                {
+                    "action": "Consult with contributors",
+                    "rationale": "Ensure the changes align with the overall model design intentions."
+                }
+            ]
+        },
+        {
+            "classification": {
+                "conflict_group": "Overlapping Change",
+                "conflict_origin": "Domain",
+                "conflict_concern": "Equivalent"
+            },
+            "description": "Both diffs modify the 'ElectricalDevice' class by adding new properties, potentially overlapping in their intent.",
+            "conflicting_elements_ids": [
+                "{AF2B79EB-E7D1-4907-ADD6-6E7D0DA05238}"
+            ],
+            "resolution_options": [
+                {
+                    "action": "Keep changes from diff_a",
+                    "rationale": "Focus on the properties added in diff_a for their specific context."
+                },
+                {
+                    "action": "Keep changes from diff_b",
+                    "rationale": "Adopt the properties introduced in diff_b for their intended enhancements."
+                },
+                {
+                    "action": "Keep changes from both diffs",
+                    "rationale": "Combine the properties from both diffs to enrich the 'ElectricalDevice' class."
+                },
+                {
+                    "action": "Consult with contributors",
+                    "rationale": "Clarify the intent behind the changes to resolve potential overlaps."
+                }
+            ]
+        }
+    ]
+}

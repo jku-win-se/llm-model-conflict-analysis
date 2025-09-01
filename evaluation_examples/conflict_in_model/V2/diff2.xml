@@ -1,0 +1,286 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml-stylesheet type='text/xsl' href='ChangeReport.xsl'?>
+<report xmlns="http://www.lieberlieber.com" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.lieberlieber.com ChangeReport.xsd" version="1.4" creatorName="LemonTree.Backend.Implementation" creatorVersion="4.1.0.0" date="2025-07-05T02:11:35">
+  <fileDetailsA title="uml.qea" isInVcs="false" name="uml.qea" size="2,44 MB" path="Data Source='Z:\EA\paper_examples\in_model\h\uml.qea';DateTimeKind=Utc;PRAGMA page_size=32768;" commitRevision="" commitAuthor="" dateModified="2025-07-04T17:53:00" />
+  <fileDetailsB title="uml_v2.qea" isInVcs="false" name="uml_v2.qea" size="2,44 MB" path="Data Source='Z:\EA\paper_examples\in_model\h\uml_v2.qea';DateTimeKind=Utc;PRAGMA page_size=32768;" commitRevision="" commitAuthor="" dateModified="2025-07-04T18:02:00" />
+  <changes>
+    <package name="PWC_DomainModel" qualifiedName="Model.Power_Window_Controller.PWC_DomainModel" guid="{F924D2EA-15E1-478c-BEFE-CD60C1B222DC}">
+      <element name="" pathToClassifier="" qualifiedName="Model.Power_Window_Controller.PWC_DomainModel.Sunroof." ltName="Sunroof → Window" ltQualifiedName="Model.Power_Window_Controller.PWC_DomainModel.Sunroof → Model.Power_Window_Controller.PWC_DomainModel.Window" qualifiedNameOld="" guid="{0166DD38-1616-4179-AAFC-D71501B71110}" umlType="Generalization" eaUmlType="Generalization" diffState="New">
+        <changedProperties>
+          <property name="Abstractions" namespace="" oldValue="" newValue="" diffState="New" />
+          <property name="Alias" namespace="MyUmlExt" oldValue="" newValue="" diffState="New" />
+          <property name="BoundElement" namespace="" oldValue="" newValue="Sunroof{09E8D5B7-698E-463a-9470-9BDD9F2EC4C2}:Class" diffState="New" />
+          <property name="Documentation" namespace="MyUml" oldValue="" newValue="" diffState="New" />
+          <property name="EA Specifics 1.0::End_Edge" namespace="" oldValue="" newValue="0" diffState="New" />
+          <property name="EA Specifics 1.0::IsBold" namespace="" oldValue="" newValue="0" diffState="New" />
+          <property name="EA Specifics 1.0::LineColor" namespace="" oldValue="" newValue="-1" diffState="New" />
+          <property name="EA Specifics 1.0::OwningDiagram" namespace="" oldValue="" newValue="" diffState="New" />
+          <property name="EA Specifics 1.0::PDATA5" namespace="" oldValue="" newValue="SX=0;SY=0;EX=0;EY=0;" diffState="New" />
+          <property name="EA Specifics 1.0::PtEndX" namespace="" oldValue="" newValue="0" diffState="New" />
+          <property name="EA Specifics 1.0::PtEndY" namespace="" oldValue="" newValue="0" diffState="New" />
+          <property name="EA Specifics 1.0::PtStartX" namespace="" oldValue="" newValue="0" diffState="New" />
+          <property name="EA Specifics 1.0::PtStartY" namespace="" oldValue="" newValue="0" diffState="New" />
+          <property name="EA Specifics 1.0::RouteStyle" namespace="" oldValue="" newValue="3" diffState="New" />
+          <property name="EA Specifics 1.0::SeqNo" namespace="" oldValue="" newValue="0" diffState="New" />
+          <property name="EA Specifics 1.0::Start_Edge" namespace="" oldValue="" newValue="0" diffState="New" />
+          <property name="EA Specifics 1.0::StateFlags" namespace="" oldValue="" newValue="" diffState="New" />
+          <property name="EA Specifics 1.0::Target2" namespace="" oldValue="" newValue="" diffState="New" />
+          <property name="General" namespace="" oldValue="" newValue="Window{5D55FA94-67FE-4397-B58D-A518B40620AB}:Class" diffState="New" />
+          <property name="IsLeaf" namespace="MyUml" oldValue="" newValue="false" diffState="New" />
+          <property name="IsSubstitutable" namespace="MyUml" oldValue="" newValue="true" diffState="New" />
+          <property name="Name" namespace="MyUml" oldValue="" newValue="" diffState="New" />
+          <property name="RelatedElements" namespace="" oldValue="" newValue="Sunroof{09E8D5B7-698E-463a-9470-9BDD9F2EC4C2}:Class, Window{5D55FA94-67FE-4397-B58D-A518B40620AB}:Class" diffState="New" />
+          <property name="Source" namespace="" oldValue="" newValue="Sunroof{09E8D5B7-698E-463a-9470-9BDD9F2EC4C2}:Class" diffState="New" />
+          <property name="Specific" namespace="" oldValue="" newValue="Sunroof{09E8D5B7-698E-463a-9470-9BDD9F2EC4C2}:Class" diffState="New" />
+          <property name="Stereotype" namespace="" oldValue="" newValue="" diffState="New" />
+          <property name="Stereotypes" namespace="" oldValue="" newValue="" diffState="New" />
+          <property name="Target" namespace="" oldValue="" newValue="Window{5D55FA94-67FE-4397-B58D-A518B40620AB}:Class" diffState="New" />
+          <property name="TemplateSignature" namespace="" oldValue="" newValue="" diffState="New" />
+          <property name="UmlType" namespace="" oldValue="" newValue="Generalization" diffState="New" />
+          <property name="Visibility" namespace="MyUml" oldValue="" newValue="Public" diffState="New" />
+        </changedProperties>
+        <connectedElements>
+          <connectedElement umlType="Class" qualifiedName="Model.Power_Window_Controller.PWC_DomainModel.Sunroof" guid="{09E8D5B7-698E-463a-9470-9BDD9F2EC4C2}" />
+          <connectedElement umlType="Class" qualifiedName="Model.Power_Window_Controller.PWC_DomainModel.Window" guid="{5D55FA94-67FE-4397-B58D-A518B40620AB}" />
+        </connectedElements>
+      </element>
+      <classifier umlType="Class" name="Sunroof" qualifiedName="Model.Power_Window_Controller.PWC_DomainModel.Sunroof" guid="{09E8D5B7-698E-463a-9470-9BDD9F2EC4C2}">
+        <element name="Sunroof" pathToClassifier="" qualifiedName="Model.Power_Window_Controller.PWC_DomainModel.Sunroof" ltName="Sunroof" ltQualifiedName="Model.Power_Window_Controller.PWC_DomainModel.Sunroof" qualifiedNameOld="" guid="{09E8D5B7-698E-463a-9470-9BDD9F2EC4C2}" umlType="Class" eaUmlType="Class" diffState="New">
+          <changedProperties>
+            <property name="Alias" namespace="MyUmlExt" oldValue="" newValue="" diffState="New" />
+            <property name="ClassifierBehavior" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="CompositeDiagram" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="Documentation" namespace="MyUml" oldValue="" newValue="" diffState="New" />
+            <property name="EA Specifics 1.0::Author" namespace="" oldValue="" newValue="unkwn" diffState="New" />
+            <property name="EA Specifics 1.0::Backcolor" namespace="" oldValue="" newValue="-1" diffState="New" />
+            <property name="EA Specifics 1.0::BorderStyle" namespace="" oldValue="" newValue="0" diffState="New" />
+            <property name="EA Specifics 1.0::BorderWidth" namespace="" oldValue="" newValue="-1" diffState="New" />
+            <property name="EA Specifics 1.0::Bordercolor" namespace="" oldValue="" newValue="-1" diffState="New" />
+            <property name="EA Specifics 1.0::Complexity" namespace="" oldValue="" newValue="1" diffState="New" />
+            <property name="EA Specifics 1.0::EventFlags" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="EA Specifics 1.0::Fontcolor" namespace="" oldValue="" newValue="-1" diffState="New" />
+            <property name="EA Specifics 1.0::Language" namespace="" oldValue="" newValue="Java" diffState="New" />
+            <property name="EA Specifics 1.0::Phase" namespace="" oldValue="" newValue="1.0" diffState="New" />
+            <property name="EA Specifics 1.0::Pos" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="EA Specifics 1.0::Status" namespace="" oldValue="" newValue="Proposed" diffState="New" />
+            <property name="EA Specifics 1.0::Style" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="EA Specifics 1.0::StyleEx" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="EA Specifics 1.0::Version" namespace="" oldValue="" newValue="1.0" diffState="New" />
+            <property name="HasCompositeDiagram" namespace="MyUmlExt" oldValue="" newValue="false" diffState="New" />
+            <property name="IsAbstract" namespace="MyUml" oldValue="" newValue="false" diffState="New" />
+            <property name="IsActive" namespace="MyUml" oldValue="" newValue="false" diffState="New" />
+            <property name="IsFinalSpecialization" namespace="MyUml" oldValue="" newValue="false" diffState="New" />
+            <property name="IsLeaf" namespace="MyUml" oldValue="" newValue="false" diffState="New" />
+            <property name="Name" namespace="MyUml" oldValue="" newValue="Sunroof" diffState="New" />
+            <property name="Stereotype" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="Stereotypes" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="TemplateBindings" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="TemplateSignature" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="UmlType" namespace="" oldValue="" newValue="Class" diffState="New" />
+            <property name="Visibility" namespace="MyUml" oldValue="" newValue="Public" diffState="New" />
+          </changedProperties>
+        </element>
+        <element name="" pathToClassifier="Sunroof" qualifiedName="Model.Power_Window_Controller.PWC_DomainModel.Sunroof." ltName=":Window" ltQualifiedName="Model.Power_Window_Controller.PWC_DomainModel.Sunroof.:Window" qualifiedNameOld="" guid="{48de28cb-5193-30a2-bde0-d623f33162cf}" umlType="ConnectorEnd" eaUmlType="ConnectorEnd" diffState="New">
+          <changedProperties>
+            <property name="AggregationKind" namespace="MyUml" oldValue="" newValue="None" diffState="New" />
+            <property name="Alias" namespace="MyUmlExt" oldValue="" newValue="" diffState="New" />
+            <property name="Class" namespace="" oldValue="" newValue="Sunroof{09E8D5B7-698E-463a-9470-9BDD9F2EC4C2}:Class" diffState="New" />
+            <property name="ConnectedElement" namespace="" oldValue="" newValue="Window{5D55FA94-67FE-4397-B58D-A518B40620AB}:Class" diffState="New" />
+            <property name="DataType" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="DefaultValue" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="DeployedElements" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="Deployments" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="Documentation" namespace="MyUml" oldValue="" newValue="" diffState="New" />
+            <property name="EA Specifics 1.0::DestStyle::AllowDuplicates" namespace="" oldValue="" newValue="0" diffState="New" />
+            <property name="EA Specifics 1.0::DestStyle::Derived" namespace="" oldValue="" newValue="0" diffState="New" />
+            <property name="EA Specifics 1.0::DestStyle::Navigable" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="EA Specifics 1.0::DestStyle::Union" namespace="" oldValue="" newValue="0" diffState="New" />
+            <property name="Interface" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="IsDerived" namespace="" oldValue="" newValue="False" diffState="New" />
+            <property name="IsDerivedUnion" namespace="MyUml" oldValue="" newValue="false" diffState="New" />
+            <property name="IsID" namespace="MyUml" oldValue="" newValue="false" diffState="New" />
+            <property name="IsLeaf" namespace="MyUml" oldValue="" newValue="false" diffState="New" />
+            <property name="IsNavigable" namespace="MyUml" oldValue="" newValue="true" diffState="New" />
+            <property name="IsOrdered" namespace="MyUml" oldValue="" newValue="false" diffState="New" />
+            <property name="IsReadOnly" namespace="MyUml" oldValue="" newValue="false" diffState="New" />
+            <property name="IsStatic" namespace="MyUml" oldValue="" newValue="false" diffState="New" />
+            <property name="IsUnique" namespace="MyUml" oldValue="" newValue="true" diffState="New" />
+            <property name="Lower" namespace="" oldValue="" newValue="1" diffState="New" />
+            <property name="Name" namespace="MyUml" oldValue="" newValue="" diffState="New" />
+            <property name="OwningClassifier" namespace="" oldValue="" newValue="Sunroof{09E8D5B7-698E-463a-9470-9BDD9F2EC4C2}:Class" diffState="New" />
+            <property name="PartWithPort" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="PropertyKind" namespace="MyUmlExt" oldValue="" newValue="AssociationEnd" diffState="New" />
+            <property name="RedefinedProperties" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="Role" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="Stereotype" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="Stereotypes" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="SubsettedProperties" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="Type" namespace="" oldValue="" newValue="Window{5D55FA94-67FE-4397-B58D-A518B40620AB}:Class" diffState="New" />
+            <property name="UmlType" namespace="" oldValue="" newValue="ConnectorEnd" diffState="New" />
+            <property name="Upper" namespace="" oldValue="" newValue="1" diffState="New" />
+            <property name="Visibility" namespace="MyUml" oldValue="" newValue="Public" diffState="New" />
+          </changedProperties>
+        </element>
+        <element name="" pathToClassifier="Sunroof" qualifiedName="Model.Power_Window_Controller.PWC_DomainModel.Sunroof." ltName=":Sunroof" ltQualifiedName="Model.Power_Window_Controller.PWC_DomainModel.Sunroof.:Sunroof" qualifiedNameOld="" guid="{515ad3bf-63cb-1401-a0e2-6ea2228a7a49}" umlType="ConnectorEnd" eaUmlType="ConnectorEnd" diffState="New">
+          <changedProperties>
+            <property name="AggregationKind" namespace="MyUml" oldValue="" newValue="None" diffState="New" />
+            <property name="Alias" namespace="MyUmlExt" oldValue="" newValue="" diffState="New" />
+            <property name="Class" namespace="" oldValue="" newValue="Window{5D55FA94-67FE-4397-B58D-A518B40620AB}:Class" diffState="New" />
+            <property name="ConnectedElement" namespace="" oldValue="" newValue="Sunroof{09E8D5B7-698E-463a-9470-9BDD9F2EC4C2}:Class" diffState="New" />
+            <property name="DataType" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="DefaultValue" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="DeployedElements" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="Deployments" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="Documentation" namespace="MyUml" oldValue="" newValue="" diffState="New" />
+            <property name="EA Specifics 1.0::SourceStyle::AllowDuplicates" namespace="" oldValue="" newValue="0" diffState="New" />
+            <property name="EA Specifics 1.0::SourceStyle::Derived" namespace="" oldValue="" newValue="0" diffState="New" />
+            <property name="EA Specifics 1.0::SourceStyle::Navigable" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="EA Specifics 1.0::SourceStyle::Union" namespace="" oldValue="" newValue="0" diffState="New" />
+            <property name="Interface" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="IsDerived" namespace="" oldValue="" newValue="False" diffState="New" />
+            <property name="IsDerivedUnion" namespace="MyUml" oldValue="" newValue="false" diffState="New" />
+            <property name="IsID" namespace="MyUml" oldValue="" newValue="false" diffState="New" />
+            <property name="IsLeaf" namespace="MyUml" oldValue="" newValue="false" diffState="New" />
+            <property name="IsNavigable" namespace="MyUml" oldValue="" newValue="false" diffState="New" />
+            <property name="IsOrdered" namespace="MyUml" oldValue="" newValue="false" diffState="New" />
+            <property name="IsReadOnly" namespace="MyUml" oldValue="" newValue="false" diffState="New" />
+            <property name="IsStatic" namespace="MyUml" oldValue="" newValue="false" diffState="New" />
+            <property name="IsUnique" namespace="MyUml" oldValue="" newValue="true" diffState="New" />
+            <property name="Lower" namespace="" oldValue="" newValue="1" diffState="New" />
+            <property name="Name" namespace="MyUml" oldValue="" newValue="" diffState="New" />
+            <property name="OwningClassifier" namespace="" oldValue="" newValue="Window{5D55FA94-67FE-4397-B58D-A518B40620AB}:Class" diffState="New" />
+            <property name="PartWithPort" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="PropertyKind" namespace="MyUmlExt" oldValue="" newValue="AssociationEnd" diffState="New" />
+            <property name="RedefinedProperties" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="Role" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="Stereotype" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="Stereotypes" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="SubsettedProperties" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="Type" namespace="" oldValue="" newValue="Sunroof{09E8D5B7-698E-463a-9470-9BDD9F2EC4C2}:Class" diffState="New" />
+            <property name="UmlType" namespace="" oldValue="" newValue="ConnectorEnd" diffState="New" />
+            <property name="Upper" namespace="" oldValue="" newValue="1" diffState="New" />
+            <property name="Visibility" namespace="MyUml" oldValue="" newValue="Public" diffState="New" />
+          </changedProperties>
+        </element>
+      </classifier>
+      <diagram diagramType="Logical" name="PWC_DomainModel" qualifiedName="Model.Power_Window_Controller.PWC_DomainModel.PWC_DomainModel" guid="{A3363ED7-6A5F-4b18-B46D-E1A34B1298C4}">
+        <element name="PWC_DomainModel" pathToClassifier="" qualifiedName="Model.Power_Window_Controller.PWC_DomainModel.PWC_DomainModel" ltName="PWC_DomainModel:LogicalDiagram" ltQualifiedName="Model.Power_Window_Controller.PWC_DomainModel.PWC_DomainModel:LogicalDiagram" qualifiedNameOld="Model.Power_Window_Controller.PWC_DomainModel.PWC_DomainModel" guid="{A3363ED7-6A5F-4b18-B46D-E1A34B1298C4}" umlType="ea_Diagram" eaUmlType="Diagram" diffState="SubElementModified">
+          <changedProperties>
+            <property name="GraphEdges" namespace="" oldValue="{12976ff8-6f9b-4690-3426-c8ef42d625e7}:ea_DiagramLink, {2804a9bd-b6f7-a100-b057-2c116370b047}:ea_DiagramLink, {2df9cc8e-03a4-b874-5d1c-e4f41b756749}:ea_DiagramLink, {3149ae60-1953-25e6-84e4-ef7bcabdcacf}:ea_DiagramLink, {4ba31cf4-0349-68cb-335b-a1e79e239f0d}:ea_DiagramLink, {4dff6db4-95ba-7377-f27b-a31b17bb16e4}:ea_DiagramLink, {5bdc9b29-dd8a-1b9f-1d6c-54e054c6b8c5}:ea_DiagramLink, {86ffe6f6-aada-481b-2256-303ff50afe4c}:ea_DiagramLink, {a615ff3b-31f3-68c7-dad4-91293f78e713}:ea_DiagramLink, {caa93b50-ba2d-51db-6647-a47f9f1691af}:ea_DiagramLink, {dbe4f5b6-7738-5713-61d6-a2e6f69c1810}:ea_DiagramLink, {dc97d8d8-d9e4-a8d8-d020-5909b1a60d2c}:ea_DiagramLink" newValue="{12976ff8-6f9b-4690-3426-c8ef42d625e7}:ea_DiagramLink, {2804a9bd-b6f7-a100-b057-2c116370b047}:ea_DiagramLink, {2df9cc8e-03a4-b874-5d1c-e4f41b756749}:ea_DiagramLink, {3149ae60-1953-25e6-84e4-ef7bcabdcacf}:ea_DiagramLink, {4ba31cf4-0349-68cb-335b-a1e79e239f0d}:ea_DiagramLink, {4dff6db4-95ba-7377-f27b-a31b17bb16e4}:ea_DiagramLink, {5bdc9b29-dd8a-1b9f-1d6c-54e054c6b8c5}:ea_DiagramLink, {72d61235-8f15-c873-79d2-d1634e3fb9d4}:ea_DiagramLink, {86ffe6f6-aada-481b-2256-303ff50afe4c}:ea_DiagramLink, {a615ff3b-31f3-68c7-dad4-91293f78e713}:ea_DiagramLink, {caa93b50-ba2d-51db-6647-a47f9f1691af}:ea_DiagramLink, {dbe4f5b6-7738-5713-61d6-a2e6f69c1810}:ea_DiagramLink, {dc97d8d8-d9e4-a8d8-d020-5909b1a60d2c}:ea_DiagramLink" diffState="SubElementModified" />
+            <property name="GraphNodes" namespace="" oldValue="{10e49193-aea4-9736-d897-5f0bff70243a}:ea_DiagramObject, {16a584e5-a449-e964-0fc9-f1f851eb2c83}:ea_DiagramObject, {22243e5e-4ac2-c17a-c89b-a9cd412da466}:ea_DiagramObject, {41c7ef16-5c40-1792-8557-0f3f72fb177d}:ea_DiagramObject, {65adeacc-6f27-d9b9-da47-564001f3cd5b}:ea_DiagramObject, {7cb069a6-cc9f-b961-9cd9-5906d433ea7c}:ea_DiagramObject, {993b5fad-0ea7-cc89-3dc2-35cea02e9f2f}:ea_DiagramObject, {9a87abbc-ea25-4421-f521-7d1c69325cb4}:ea_DiagramObject, {9b098218-a4e6-85d1-6596-65a18277dccd}:ea_DiagramObject" newValue="{10e49193-aea4-9736-d897-5f0bff70243a}:ea_DiagramObject, {16a584e5-a449-e964-0fc9-f1f851eb2c83}:ea_DiagramObject, {22243e5e-4ac2-c17a-c89b-a9cd412da466}:ea_DiagramObject, {41c7ef16-5c40-1792-8557-0f3f72fb177d}:ea_DiagramObject, {65adeacc-6f27-d9b9-da47-564001f3cd5b}:ea_DiagramObject, {7cb069a6-cc9f-b961-9cd9-5906d433ea7c}:ea_DiagramObject, {993b5fad-0ea7-cc89-3dc2-35cea02e9f2f}:ea_DiagramObject, {9a87abbc-ea25-4421-f521-7d1c69325cb4}:ea_DiagramObject, {9b098218-a4e6-85d1-6596-65a18277dccd}:ea_DiagramObject, {e586a143-89ba-4700-6d42-487744fb04a5}:ea_DiagramObject" diffState="SubElementModified" />
+          </changedProperties>
+        </element>
+        <element name="" pathToClassifier="" qualifiedName="Model.Power_Window_Controller.PWC_DomainModel.PWC_DomainModel." ltName="[unnamed] - { RockerSwitch, PassengerWindow }" ltQualifiedName="[unnamed] - { RockerSwitch, PassengerWindow }" qualifiedNameOld="Model.Power_Window_Controller.PWC_DomainModel.PWC_DomainModel." guid="{2804a9bd-b6f7-a100-b057-2c116370b047}" umlType="ea_DiagramLink" eaUmlType="DiagramLink" diffState="Modified">
+          <changedProperties>
+            <property name="EA Specifics 1.0::Path" namespace="" oldValue="8:43;66:43;" newValue="8:43;58:43;" diffState="Modified" />
+            <property name="WayPoints" namespace="MyUml" oldValue="" newValue="" diffState="Modified" />
+          </changedProperties>
+          <represents umlType="Association" qualifiedName="Model.Power_Window_Controller.PWC_DomainModel.PassengerWindow." guid="{2BA72E63-6DDC-4330-9FC7-EA5B20B0D91F}" />
+        </element>
+        <element name="" pathToClassifier="" qualifiedName="Model.Power_Window_Controller.PWC_DomainModel.PWC_DomainModel." ltName="DriverWindow → Window" ltQualifiedName="DriverWindow → Window" qualifiedNameOld="Model.Power_Window_Controller.PWC_DomainModel.PWC_DomainModel." guid="{5bdc9b29-dd8a-1b9f-1d6c-54e054c6b8c5}" umlType="ea_DiagramLink" eaUmlType="DiagramLink" diffState="Modified">
+          <changedProperties>
+            <property name="EA Specifics 1.0::Geometry" namespace="" oldValue="SX=0;SY=0;EX=0;EY=0;EDGE=1;$LLB=;LLT=;LMT=;LMB=;LRT=;LRB=;IRHS=;ILHS=;" newValue="SX=36;SY=0;EX=-13;EY=0;EDGE=1;$LLB=;LLT=;LMT=;LMB=;LRT=;LRB=;IRHS=;ILHS=;" diffState="Modified" />
+          </changedProperties>
+          <represents umlType="Generalization" qualifiedName="Model.Power_Window_Controller.PWC_DomainModel.DriverWindow." guid="{7EE6EB76-0AEE-46eb-A3F2-FBDE814D57DB}" />
+        </element>
+        <element name="" pathToClassifier="" qualifiedName="Model.Power_Window_Controller.PWC_DomainModel.PWC_DomainModel." ltName="Sunroof → Window" ltQualifiedName="Sunroof → Window" qualifiedNameOld="" guid="{72d61235-8f15-c873-79d2-d1634e3fb9d4}" umlType="ea_DiagramLink" eaUmlType="DiagramLink" diffState="New">
+          <changedProperties>
+            <property name="Alias" namespace="MyUmlExt" oldValue="" newValue="" diffState="New" />
+            <property name="Documentation" namespace="MyUml" oldValue="" newValue="" diffState="New" />
+            <property name="EA Specifics 1.0::Geometry" namespace="" oldValue="" newValue="SX=0;SY=0;EX=0;EY=0;EDGE=1;$LLB=;LLT=;LMT=;LMB=;LRT=;LRB=;IRHS=;ILHS=;" diffState="New" />
+            <property name="EA Specifics 1.0::Path" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="EA Specifics 1.0::Style" namespace="" oldValue="" newValue="Mode=3;EOID=042AF6B9;SOID=0B5882CE;Color=-1;LWidth=0;" diffState="New" />
+            <property name="Element" namespace="" oldValue="" newValue="{0166DD38-1616-4179-AAFC-D71501B71110}:Generalization" diffState="New" />
+            <property name="IsHidden" namespace="MyUmlExt" oldValue="" newValue="false" diffState="New" />
+            <property name="IsLeaf" namespace="MyUml" oldValue="" newValue="false" diffState="New" />
+            <property name="Name" namespace="MyUml" oldValue="" newValue="" diffState="New" />
+            <property name="Stereotype" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="Stereotypes" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="UmlType" namespace="" oldValue="" newValue="ea_DiagramLink" diffState="New" />
+            <property name="Visibility" namespace="MyUml" oldValue="" newValue="Public" diffState="New" />
+            <property name="WayPoints" namespace="MyUml" oldValue="" newValue="" diffState="New" />
+          </changedProperties>
+          <represents umlType="Generalization" qualifiedName="Model.Power_Window_Controller.PWC_DomainModel.Sunroof." guid="{0166DD38-1616-4179-AAFC-D71501B71110}" />
+        </element>
+        <element name="" pathToClassifier="" qualifiedName="Model.Power_Window_Controller.PWC_DomainModel.PWC_DomainModel." ltName="sends control command to - { PWC, ElectricMotor }" ltQualifiedName="sends control command to - { PWC, ElectricMotor }" qualifiedNameOld="Model.Power_Window_Controller.PWC_DomainModel.PWC_DomainModel." guid="{4ba31cf4-0349-68cb-335b-a1e79e239f0d}" umlType="ea_DiagramLink" eaUmlType="DiagramLink" diffState="Modified">
+          <changedProperties>
+            <property name="EA Specifics 1.0::Geometry" namespace="" oldValue="SX=74;SY=-4;EX=-43;EY=-4;EDGE=1;$LLB=;LLT=;LMT=CX=105:CY=14:OX=0:OY=23:HDN=0:BLD=0:ITA=0:UND=0:CLR=-1:ALN=1:DIR=1:ROT=0;LMB=;LRT=;LRB=;IRHS=;ILHS=;" newValue="SX=61;SY=0;EX=0;EY=-31;EDGE=1;$LLB=;LLT=;LMT=CX=105:CY=14:OX=0:OY=23:HDN=0:BLD=0:ITA=0:UND=0:CLR=-1:ALN=1:DIR=1:ROT=0;LMB=;LRT=;LRB=;IRHS=;ILHS=;" diffState="Modified" />
+            <property name="EA Specifics 1.0::Path" namespace="" oldValue="" newValue="61:152;" diffState="Modified" />
+            <property name="WayPoints" namespace="MyUml" oldValue="" newValue="" diffState="Modified" />
+          </changedProperties>
+          <represents umlType="Association" qualifiedName="Model.Power_Window_Controller.PWC_DomainModel.PWC.sends_control_command_to" guid="{85029523-1676-4608-AF19-BB27BBE4ECA8}" />
+        </element>
+        <element name="" pathToClassifier="" qualifiedName="Model.Power_Window_Controller.PWC_DomainModel.PWC_DomainModel." ltName="sends input to - { RockerSwitch, PWC }" ltQualifiedName="sends input to - { RockerSwitch, PWC }" qualifiedNameOld="Model.Power_Window_Controller.PWC_DomainModel.PWC_DomainModel." guid="{4dff6db4-95ba-7377-f27b-a31b17bb16e4}" umlType="ea_DiagramLink" eaUmlType="DiagramLink" diffState="Modified">
+          <changedProperties>
+            <property name="EA Specifics 1.0::Path" namespace="" oldValue="244:18;" newValue="343:18;" diffState="Modified" />
+            <property name="WayPoints" namespace="MyUml" oldValue="" newValue="" diffState="Modified" />
+          </changedProperties>
+          <represents umlType="Association" qualifiedName="Model.Power_Window_Controller.PWC_DomainModel.RockerSwitch.sends_input_to" guid="{1DDB768B-AF5F-4899-AE64-FA22427EBF7A}" />
+        </element>
+        <element name="" pathToClassifier="" qualifiedName="Model.Power_Window_Controller.PWC_DomainModel.PWC_DomainModel." ltName="ElectricHeater" ltQualifiedName="ElectricHeater" qualifiedNameOld="Model.Power_Window_Controller.PWC_DomainModel.PWC_DomainModel." guid="{16a584e5-a449-e964-0fc9-f1f851eb2c83}" umlType="ea_DiagramObject" eaUmlType="DiagramObject" diffState="Modified">
+          <changedProperties>
+            <property name="RectBottom" namespace="MyUml" oldValue="-219" newValue="-268" diffState="Modified" />
+            <property name="RectLeft" namespace="MyUml" oldValue="287" newValue="292" diffState="Modified" />
+            <property name="RectRight" namespace="MyUml" oldValue="377" newValue="382" diffState="Modified" />
+            <property name="RectTop" namespace="MyUml" oldValue="-184" newValue="-233" diffState="Modified" />
+          </changedProperties>
+          <represents umlType="Class" qualifiedName="Model.Power_Window_Controller.PWC_DomainModel.ElectricHeater" guid="{2A33763C-DE84-4b49-A5F2-7C3449CF8C27}" />
+        </element>
+        <element name="" pathToClassifier="" qualifiedName="Model.Power_Window_Controller.PWC_DomainModel.PWC_DomainModel." ltName="Vendor" ltQualifiedName="Vendor" qualifiedNameOld="Model.Power_Window_Controller.PWC_DomainModel.PWC_DomainModel." guid="{10e49193-aea4-9736-d897-5f0bff70243a}" umlType="ea_DiagramObject" eaUmlType="DiagramObject" diffState="Modified">
+          <changedProperties>
+            <property name="RectBottom" namespace="MyUml" oldValue="-297" newValue="-353" diffState="Modified" />
+            <property name="RectLeft" namespace="MyUml" oldValue="211" newValue="266" diffState="Modified" />
+            <property name="RectRight" namespace="MyUml" oldValue="301" newValue="356" diffState="Modified" />
+            <property name="RectTop" namespace="MyUml" oldValue="-269" newValue="-325" diffState="Modified" />
+          </changedProperties>
+          <represents umlType="Class" qualifiedName="Model.Power_Window_Controller.PWC_DomainModel.Vendor" guid="{A2A69E46-249E-4ac8-8C99-08BE13E57FE1}" />
+        </element>
+        <element name="" pathToClassifier="" qualifiedName="Model.Power_Window_Controller.PWC_DomainModel.PWC_DomainModel." ltName="Window" ltQualifiedName="Window" qualifiedNameOld="Model.Power_Window_Controller.PWC_DomainModel.PWC_DomainModel." guid="{65adeacc-6f27-d9b9-da47-564001f3cd5b}" umlType="ea_DiagramObject" eaUmlType="DiagramObject" diffState="Modified">
+          <changedProperties>
+            <property name="RectBottom" namespace="MyUml" oldValue="-260" newValue="-214" diffState="Modified" />
+            <property name="RectTop" namespace="MyUml" oldValue="-190" newValue="-144" diffState="Modified" />
+          </changedProperties>
+          <represents umlType="Class" qualifiedName="Model.Power_Window_Controller.PWC_DomainModel.Window" guid="{5D55FA94-67FE-4397-B58D-A518B40620AB}" />
+        </element>
+        <element name="" pathToClassifier="" qualifiedName="Model.Power_Window_Controller.PWC_DomainModel.PWC_DomainModel." ltName="PassengerWindow" ltQualifiedName="PassengerWindow" qualifiedNameOld="Model.Power_Window_Controller.PWC_DomainModel.PWC_DomainModel." guid="{22243e5e-4ac2-c17a-c89b-a9cd412da466}" umlType="ea_DiagramObject" eaUmlType="DiagramObject" diffState="Modified">
+          <changedProperties>
+            <property name="RectLeft" namespace="MyUml" oldValue="128" newValue="120" diffState="Modified" />
+            <property name="RectRight" namespace="MyUml" oldValue="218" newValue="210" diffState="Modified" />
+          </changedProperties>
+          <represents umlType="Class" qualifiedName="Model.Power_Window_Controller.PWC_DomainModel.PassengerWindow" guid="{12B5A8D3-47AC-4ca6-90F2-90229C74D63C}" />
+        </element>
+        <element name="" pathToClassifier="" qualifiedName="Model.Power_Window_Controller.PWC_DomainModel.PWC_DomainModel." ltName="Sunroof" ltQualifiedName="Sunroof" qualifiedNameOld="" guid="{e586a143-89ba-4700-6d42-487744fb04a5}" umlType="ea_DiagramObject" eaUmlType="DiagramObject" diffState="New">
+          <changedProperties>
+            <property name="Alias" namespace="MyUmlExt" oldValue="" newValue="" diffState="New" />
+            <property name="RectBottom" namespace="MyUml" oldValue="" newValue="-314" diffState="New" />
+            <property name="Documentation" namespace="MyUml" oldValue="" newValue="" diffState="New" />
+            <property name="EA Specifics 1.0::ObjectStyle::DUID" namespace="" oldValue="" newValue="0B5882CE" diffState="New" />
+            <property name="Hyperlink" namespace="MyUmlExt" oldValue="" newValue="" diffState="New" />
+            <property name="HyperlinkedElement" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="Image" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="IsLeaf" namespace="MyUml" oldValue="" newValue="false" diffState="New" />
+            <property name="RectLeft" namespace="MyUml" oldValue="" newValue="166" diffState="New" />
+            <property name="Name" namespace="MyUml" oldValue="" newValue="" diffState="New" />
+            <property name="RectRight" namespace="MyUml" oldValue="" newValue="256" diffState="New" />
+            <property name="Stereotype" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="Stereotypes" namespace="" oldValue="" newValue="" diffState="New" />
+            <property name="RectTop" namespace="MyUml" oldValue="" newValue="-244" diffState="New" />
+            <property name="UmlType" namespace="" oldValue="" newValue="ea_DiagramObject" diffState="New" />
+            <property name="Visibility" namespace="MyUml" oldValue="" newValue="Public" diffState="New" />
+            <property name="ZOrder" namespace="MyUml" oldValue="" newValue="1" diffState="New" />
+          </changedProperties>
+          <represents umlType="Class" qualifiedName="Model.Power_Window_Controller.PWC_DomainModel.Sunroof" guid="{09E8D5B7-698E-463a-9470-9BDD9F2EC4C2}" />
+        </element>
+        <element name="" pathToClassifier="" qualifiedName="Model.Power_Window_Controller.PWC_DomainModel.PWC_DomainModel." ltName="PWC" ltQualifiedName="PWC" qualifiedNameOld="Model.Power_Window_Controller.PWC_DomainModel.PWC_DomainModel." guid="{7cb069a6-cc9f-b961-9cd9-5906d433ea7c}" umlType="ea_DiagramObject" eaUmlType="DiagramObject" diffState="Modified">
+          <changedProperties>
+            <property name="RectBottom" namespace="MyUml" oldValue="-383" newValue="-408" diffState="Modified" />
+            <property name="RectLeft" namespace="MyUml" oldValue="279" newValue="378" diffState="Modified" />
+            <property name="RectRight" namespace="MyUml" oldValue="443" newValue="542" diffState="Modified" />
+            <property name="RectTop" namespace="MyUml" oldValue="-338" newValue="-363" diffState="Modified" />
+          </changedProperties>
+          <represents umlType="Class" qualifiedName="Model.Power_Window_Controller.PWC_DomainModel.PWC" guid="{1136409F-5DFB-4f0d-8EF3-0F5BC0109493}" />
+        </element>
+      </diagram>
+    </package>
+  </changes>
+</report>

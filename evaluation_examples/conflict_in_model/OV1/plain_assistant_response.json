@@ -1,0 +1,33 @@
+{
+    "changes": {
+        "diff_a": "Removal of the 'ElectricHeater' class and its associations.",
+        "diff_b": "Modification of the 'ElectricHeater' class by adding a new property 'power'."
+    },
+    "conflicts": [
+        {
+            "classification": {
+                "conflict_group": "Overlapping Change",
+                "conflict_origin": "Domain",
+                "conflict_concern": "Contradicting"
+            },
+            "description": "The 'ElectricHeater' class is removed in diff_a, while it is modified in diff_b.",
+            "conflicting_elements_ids": [
+                "{2A33763C-DE84-4b49-A5F2-7C3449CF8C27}"
+            ],
+            "resolution_options": [
+                {
+                    "action": "Keep changes from diff_a",
+                    "rationale": "The removal of the class aligns with the intent of diff_a."
+                },
+                {
+                    "action": "Keep changes from diff_b",
+                    "rationale": "The modification of the class aligns with the intent of diff_b."
+                },
+                {
+                    "action": "Consult with contributors",
+                    "rationale": "To determine the intended outcome for the 'ElectricHeater' class."
+                }
+            ]
+        }
+    ]
+}

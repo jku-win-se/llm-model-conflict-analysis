@@ -1,0 +1,39 @@
+{
+    "changes": {
+        "diff_a": "Changes in diff_a include the introduction of a new class 'OperableWindow' and its generalizations, modifications to the 'DriverWindow' and 'PassengerWindow' classes, and the removal of their direct generalizations to 'Window'.",
+        "diff_b": "Changes in diff_b include the addition of a new class 'Sunroof' and its generalization to 'Window'."
+    },
+    "conflicts": [
+        {
+            "classification": {
+                "conflict_group": "Overlapping Change",
+                "conflict_origin": "Domain",
+                "conflict_concern": "Contradicting"
+            },
+            "description": "The generalization hierarchy for 'Window' is modified in both diffs, potentially leading to inconsistencies.",
+            "conflicting_elements_ids": [
+                "{5D55FA94-67FE-4397-B58D-A518B40620AB}",
+                "{03AB49F1-AF80-4be2-90D5-D3BAD10EE478}",
+                "{09E8D5B7-698E-463a-9470-9BDD9F2EC4C2}"
+            ],
+            "resolution_options": [
+                {
+                    "action": "Keep changes from diff_a",
+                    "rationale": "Preserves the new hierarchy introduced in diff_a."
+                },
+                {
+                    "action": "Keep changes from diff_b",
+                    "rationale": "Maintains the addition of the 'Sunroof' class and its generalization."
+                },
+                {
+                    "action": "Keep changes from both diffs",
+                    "rationale": "Integrates both changes, requiring careful reconciliation of the hierarchy."
+                },
+                {
+                    "action": "Consult with contributors",
+                    "rationale": "Ensures alignment on the intended model structure."
+                }
+            ]
+        }
+    ]
+}

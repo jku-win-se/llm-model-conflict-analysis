@@ -1,0 +1,33 @@
+{
+    "changes": {
+        "diff_a": "Change in diff_a modifies the property 'type' of the class 'ElectricMotor' to 'DC'.",
+        "diff_b": "Change in diff_b modifies the property 'type' of the class 'ElectricMotor' to use an enumeration 'MotorType' with literals 'AC' and 'DC'."
+    },
+    "conflicts": [
+        {
+            "classification": {
+                "conflict_group": "Overlapping Change",
+                "conflict_origin": "Domain",
+                "conflict_concern": "Contradicting"
+            },
+            "description": "Both diffs modify the 'type' property of 'ElectricMotor' but in conflicting ways: diff_a renames it to 'DC', while diff_b changes its type to an enumeration.",
+            "conflicting_elements_ids": [
+                "{E27D3922-101D-4a84-968E-0899138E8BEB}"
+            ],
+            "resolution_options": [
+                {
+                    "action": "Keep changes from diff_a",
+                    "rationale": "Preserves the simpler modification of renaming the property."
+                },
+                {
+                    "action": "Keep changes from diff_b",
+                    "rationale": "Implements a more structured approach by introducing an enumeration for the property type."
+                },
+                {
+                    "action": "Consult with contributors",
+                    "rationale": "Ensures the resolution aligns with the intended design and requirements."
+                }
+            ]
+        }
+    ]
+}
